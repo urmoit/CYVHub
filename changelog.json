@@ -1,42 +1,62 @@
 {
   "name": "CYVHUB",
   "product": "CYVHUB Loader",
-  "version": "1.3.0",
-  "date": "2026-12-13",
+  "version": "1.3.1",
+  "date": "2026-12-14",
+  "headline": "Landlord Empire is here",
+  "description": "A new game script for Landlord Empire! It collects your tills, buys and upgrades shops, opens new cities and claims every reward, with a Stats tab and Discord webhook.",
+  "color": "#22C55E",
+  "scriptLink": "https://discord.com/channels/1360986140978446356/1361044944592048459",
+  "premiumLink": "https://cyvhubweb-2.vercel.app/premium",
+  "websiteLink": "https://cyvhubweb-2.vercel.app/",
+  "footer": "Thanks for using CYVHUB",
   "changes": [
     {
       "type": "added",
-      "title": "CYVHUB Premium",
-      "summary": "Premium keys: 7 Days, 30 Days or Lifetime, bought with Robux or a gift card in Discord.",
-      "details": "A key locks to the first Roblox account that uses it. 7 and 30 day keys start counting on first use. Run script_key = \"CYV-XXXX-XXXX-XXXX\" above the loader once; the key is saved after that."
+      "title": "Landlord Empire",
+      "summary": "New game script: auto collect, auto buy shops, auto upgrade shops and auto shop slots.",
+      "details": "Works in whichever city you play. It leaves other players’ cities automatically, because nothing works while you are only watching."
     },
     {
       "type": "added",
-      "title": "Premium scripts",
-      "summary": "A valid key loads the premium build of every game and Universal.",
-      "details": "Gold PREMIUM badge in the menu, Premium on the Welcome card, and the Premium page shows your plan and time left."
+      "title": "City upgrades, districts and landmarks",
+      "summary": "Buys More Income, Reach, Auto Cashier and Offline Manager, unlocks districts and buys landmarks.",
+      "details": "Always the cheapest upgrade first, and you pick which upgrades it may buy."
     },
     {
-      "type": "changed",
-      "title": "Loading screen",
-      "summary": "Shows CYVHUB PREMIUM, your plan and time left in gold when your key is active."
+      "type": "added",
+      "title": "New cities",
+      "summary": "Opens the cheapest city you have not opened yet, when this city is done or as soon as you can pay for it.",
+      "details": "Opening a city moves you there, so it brings you back to the city you were farming (you can turn that off)."
     },
     {
-      "type": "fixed",
-      "title": "Old loader cached",
-      "summary": "The loader and game scripts are always fetched fresh.",
-      "details": "Some executors cache downloads for the whole session, which kept an old loader running that did not know Cord Crew. main.lua now always pulls the newest loader."
+      "type": "added",
+      "title": "Rewards, projects and rebirth",
+      "summary": "Claims playtime and daily gifts and weekly tasks, runs projects and can rebirth for you.",
+      "details": "Project size is your choice (small, medium or big). Auto Rebirth is off by default."
     },
     {
-      "type": "fixed",
-      "title": "Free scripts showing premium",
-      "summary": "Free scripts never show Premium as active, even after a premium session."
+      "type": "added",
+      "title": "Stats tab",
+      "summary": "City, money, shops, income by category, network, city upgrades, rebirth and city progress, all your cities and session rates."
     },
     {
-      "type": "changed",
-      "title": "Website Premium page",
-      "summary": "New CYVHUB Premium banner, Robux and gift card prices, Buy in Discord buttons and a three-step guide.",
-      "details": "The plans show both the gift card (USD) and Robux price. The key loader is on the page with a Copy button."
+      "type": "added",
+      "title": "Discord webhook",
+      "summary": "Progress updates every 5-60 minutes, plus posts when you open a city, rebirth or buy a landmark.",
+      "details": "Uses the CYVHUB webhook by default. Paste your own URLs (comma separated); they are saved on your PC."
+    },
+    {
+      "type": "added",
+      "title": "Premium: webhook layouts",
+      "summary": "Premium adds three webhook layouts: Compact, Dashboard and Report.",
+      "details": "Compact is one line, Dashboard shows progress bars, Report shows what changed since the last post. Free keeps the Classic layout."
+    },
+    {
+      "type": "added",
+      "title": "Premium: webhook pings",
+      "summary": "Premium can ping your Discord account or a role in webhook posts.",
+      "details": "Paste a user ID or role ID. Ping on events only (new city, rebirth, landmark) or on every post. Only that ID is pinged, never @everyone."
     }
   ]
 }
