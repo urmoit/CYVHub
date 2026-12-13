@@ -1,58 +1,42 @@
 {
   "name": "CYVHUB",
   "product": "CYVHUB Loader",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "date": "2026-12-13",
   "changes": [
     {
       "type": "added",
-      "title": "Construction Tycoon",
-      "summary": "New game script: auto pickup and build, truck restock, upgrades, auto next job, daily spin and advent gifts.",
-      "details": "Uses the game's own pad, supply, purchase and company remotes. Your plot is read from the game, so it follows you after every rejoin. Upgrades only spend in-game coins."
+      "title": "CYVHUB Premium",
+      "summary": "Premium keys: 7 Days, 30 Days or Lifetime, bought with Robux or a gift card in Discord.",
+      "details": "A key locks to the first Roblox account that uses it. 7 and 30 day keys start counting on first use. Run script_key = \"CYV-XXXX-XXXX-XXXX\" above the loader once; the key is saved after that."
     },
     {
       "type": "added",
-      "title": "Construction Tycoon: jobs",
-      "summary": "Auto Start New Job only starts jobs you have not built yet, and the job done popup closes itself.",
-      "details": "Reads the game's own job list. Toggles for Buildings, Landmarks and Properties, plus Repeat Built Jobs When Done and a Start Next Job Now button."
-    },
-    {
-      "type": "added",
-      "title": "Construction Tycoon: Stats tab",
-      "summary": "Live company dashboard.",
-      "details": "Level and XP, cash, job progress, steps left and payout still to earn, materials left per type, storage and truck cargo, crew and builder levels, and session cash and XP per hour."
-    },
-    {
-      "type": "added",
-      "title": "Construction Tycoon: Welcome dashboard",
-      "summary": "Profile card, live FPS and ping graphs, server tools and a Discord card.",
-      "details": "Hide name / avatar chips, players and session time, Rejoin / Hop / Lowest / Job ID buttons, and a Discord card with live online and member counts."
+      "title": "Premium scripts",
+      "summary": "A valid key loads the premium build of every game and Universal.",
+      "details": "Gold PREMIUM badge in the menu, Premium on the Welcome card, and the Premium page shows your plan and time left."
     },
     {
       "type": "changed",
-      "title": "Premium page",
-      "summary": "Redesigned in every game script.",
-      "details": "Hero banner, three plan tiles side by side (7 Days, 30 Days, Lifetime) with per-day pricing and badges, an Every plan includes list, a Free vs Premium table and a Join Discord footer."
-    },
-    {
-      "type": "changed",
-      "title": "Loader",
-      "summary": "New loading screen.",
-      "details": "Game card with a status dot, progress percentage, Detect / Fetch / Compile / Start step tracker, colour-coded changelog (New, Changed, Fixed, Removed), a Skip button and a cleaner fade-out. Fits small screens."
-    },
-    {
-      "type": "removed",
-      "title": "Boat Evolution",
-      "summary": "The Boat Evolution module and its loader entry were removed.",
-      "details": "Players in Boat Evolution now get the Universal script."
+      "title": "Loading screen",
+      "summary": "Shows CYVHUB PREMIUM, your plan and time left in gold when your key is active."
     },
     {
       "type": "fixed",
-      "title": "Loader errors",
-      "summary": "A script that fails to compile now shows the real error.",
-      "details": "Previously a compile failure surfaced as 'attempt to call a nil value'. The loader also closes itself after a successful load."
+      "title": "Old loader cached",
+      "summary": "The loader and game scripts are always fetched fresh.",
+      "details": "Some executors cache downloads for the whole session, which kept an old loader running that did not know Cord Crew. main.lua now always pulls the newest loader."
+    },
+    {
+      "type": "fixed",
+      "title": "Free scripts showing premium",
+      "summary": "Free scripts never show Premium as active, even after a premium session."
+    },
+    {
+      "type": "changed",
+      "title": "Website Premium page",
+      "summary": "New CYVHUB Premium banner, Robux and gift card prices, Buy in Discord buttons and a three-step guide.",
+      "details": "The plans show both the gift card (USD) and Robux price. The key loader is on the page with a Copy button."
     }
-  ],
-  "footer": "Thanks for using CYVHUB",
-  "scriptLink": "https://discord.com/channels/1360986140978446356/1361044944592048459"
+  ]
 }
