@@ -1,11 +1,11 @@
 {
   "name": "CYVHUB",
   "product": "CYVHUB Loader",
-  "version": "1.3.1",
-  "date": "2026-12-14",
-  "headline": "Landlord Empire is here",
-  "description": "A new game script for Landlord Empire! It collects your tills, buys and upgrades shops, opens new cities and claims every reward, with a Stats tab and Discord webhook.",
-  "color": "#22C55E",
+  "version": "1.3.2",
+  "date": "2026-12-19",
+  "headline": "Form A Func Tycoon is here",
+  "description": "A new game script for Form A Func Tycoon! It hosts your Funcs, buys upgrades and extras, moves venue, hires staff and claims every reward, with a Stats tab and Discord webhook.",
+  "color": "#EC4899",
   "scriptLink": "https://discord.com/channels/1360986140978446356/1361044944592048459",
   "premiumLink": "https://cyvhubweb-2.vercel.app/premium",
   "websiteLink": "https://cyvhubweb-2.vercel.app/",
@@ -13,50 +13,42 @@
   "changes": [
     {
       "type": "added",
-      "title": "Landlord Empire",
-      "summary": "New game script: auto collect, auto buy shops, auto upgrade shops and auto shop slots.",
-      "details": "Works in whichever city you play. It leaves other players’ cities automatically, because nothing works while you are only watching."
+      "title": "Form A Func Tycoon",
+      "summary": "New game script: auto host Funcs, or hire the Party Manager and keep its auto-host on.",
+      "details": "It also collects the manager's away earnings."
     },
     {
       "type": "added",
-      "title": "City upgrades, districts and landmarks",
-      "summary": "Buys More Income, Reach, Auto Cashier and Offline Manager, unlocks districts and buys landmarks.",
-      "details": "Always the cheapest upgrade first, and you pick which upgrades it may buy."
+      "title": "Upgrades, extras and venues",
+      "summary": "Buys the cheapest gear upgrade, the next extra and ticket lanes, and moves to the next venue when you can pay.",
+      "details": "Save for Next Venue stops upgrades and extras from spending that money."
     },
     {
       "type": "added",
-      "title": "New cities",
-      "summary": "Opens the cheapest city you have not opened yet, when this city is done or as soon as you can pay for it.",
-      "details": "Opening a city moves you there, so it brings you back to the city you were farming (you can turn that off)."
+      "title": "Staff",
+      "summary": "Hires cleaners and security up to your venue's limit and swaps in the best DJ."
     },
     {
       "type": "added",
-      "title": "Rewards, projects and rebirth",
-      "summary": "Claims playtime and daily gifts and weekly tasks, runs projects and can rebirth for you.",
-      "details": "Project size is your choice (small, medium or big). Auto Rebirth is off by default."
+      "title": "Rewards and Christmas event",
+      "summary": "Claims playtime gifts and the daily reward, opens today's advent door and claims finished Christmas Rager quests."
     },
     {
       "type": "added",
       "title": "Stats tab",
-      "summary": "City, money, shops, income by category, network, city upgrades, rebirth and city progress, all your cities and session rates."
+      "summary": "Club, venue, money, crowd, hype, rating, gear, extras, DJ, manager and session rates."
     },
     {
       "type": "added",
       "title": "Discord webhook",
-      "summary": "Progress updates every 5-60 minutes, plus posts when you open a city, rebirth or buy a landmark.",
+      "summary": "Progress updates every 5-60 minutes, plus posts when you move venue or open an advent door.",
       "details": "Uses the CYVHUB webhook by default. Paste your own URLs (comma separated); they are saved on your PC."
     },
     {
       "type": "added",
-      "title": "Premium: webhook layouts",
-      "summary": "Premium adds three webhook layouts: Compact, Dashboard and Report.",
-      "details": "Compact is one line, Dashboard shows progress bars, Report shows what changed since the last post. Free keeps the Classic layout."
-    },
-    {
-      "type": "added",
-      "title": "Premium: webhook pings",
-      "summary": "Premium can ping your Discord account or a role in webhook posts.",
-      "details": "Paste a user ID or role ID. Ping on events only (new city, rebirth, landmark) or on every post. Only that ID is pinged, never @everyone."
+      "title": "Premium: webhook layouts and pings",
+      "summary": "Premium adds Compact, Dashboard and Report layouts and can ping your Discord account or a role.",
+      "details": "Ping on events only or on every post. Only that ID is pinged, never @everyone. Free keeps Classic."
     }
   ]
 }
