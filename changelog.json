@@ -2,10 +2,10 @@
   "name": "CYVHUB",
   "product": "CYVHUB Loader",
   "layout": 2,
-  "version": "1.3.3",
-  "date": "2026-12-19",
-  "headline": "Form A Func v1.0.1: bug fixes and instant Funcs",
-  "description": "Form A Func Tycoon v1.0.1 fixes auto buying at a new venue, places what you buy with no popup, starts the next Func instantly and hires the best performer. The CYVHUB button is easier to see in every game and moves away from game UI.",
+  "version": "1.3.4",
+  "date": "2026-12-20",
+  "headline": "Form A Func v1.0.2: full screen stats",
+  "description": "Form A Func Tycoon v1.0.2 adds Full Screen Stats: a big club dashboard in the game's style that hides all other UI until you press X.",
   "color": "#EC4899",
   "scriptLink": "https://discord.com/channels/1360986140978446356/1361044944592048459",
   "premiumLink": "https://cyvhubweb-2.vercel.app/premium",
@@ -13,12 +13,12 @@
   "footer": "Thanks for using CYVHUB",
   "loader": {
     "name": "CYVHUB Loader",
-    "version": "1.3.3",
+    "version": "1.3.4",
     "changes": [
       {
         "type": "changed",
         "title": "What's new",
-        "summary": "Shows the Form A Func Tycoon v1.0.1 fixes and new features."
+        "summary": "Shows the Form A Func Tycoon v1.0.2 update."
       }
     ]
   },
@@ -27,58 +27,22 @@
       "id": "form-a-func-tycoon",
       "name": "Form A Func Tycoon",
       "icon": "🎉",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "status": "updated",
       "expanded": true,
-      "summary": "Bug fixes, auto place with no popup, instant Funcs and the best performer.",
+      "summary": "New: Full Screen Stats, and Premium can customize it.",
       "changes": [
         {
-          "type": "fixed",
-          "title": "Auto Buy Upgrades",
-          "summary": "Now also buys Build items like the Drinks Bar, Food Stand and Merch Stands, not only gear upgrades."
-        },
-        {
-          "type": "fixed",
-          "title": "Save for Next Venue",
-          "summary": "No longer stops Auto Buy Upgrades at a new venue (Stage Light Towers, Searchlights, Flame Cannons and more).",
-          "details": "It only starts saving once the venue's gear is all bought."
-        },
-        {
-          "type": "fixed",
-          "title": "Auto Move to Next Venue",
-          "summary": "Your gear no longer stays in storage after a move. Everything is set up at the new venue for you."
+          "type": "added",
+          "title": "Full Screen Stats",
+          "summary": "A big club dashboard in the game's style, opened from the Overview page of the Stats tab.",
+          "details": "Cash, money per hour, how long until you can afford the next venue, fans, club, progress, what to buy next, this session, staff, and timers for the next gift, Santa, the daily reward and more. It hides all other UI until you press X."
         },
         {
           "type": "added",
-          "title": "Auto Set Up Everything",
-          "summary": "Anything that asks to be placed (things you buy in Build, gear after a venue move) goes straight to its suggested spot with no Moving popup.",
-          "details": "On by default. Works like the game's SET UP ALL button. There is also a Set Up Everything Now button in Misc."
-        },
-        {
-          "type": "added",
-          "title": "Premium: Instant Next Func",
-          "summary": "The moment a Func ends it starts the next one and sends the invites, so there is no 12 second wait.",
-          "details": "Before it starts, it buys everything Auto Buy can afford: Build items, upgrades, extras and ticket lanes."
-        },
-        {
-          "type": "added",
-          "title": "Auto Hire Best Performer",
-          "summary": "Books the performer with the biggest pay bonus your venue allows and you can afford."
-        }
-      ]
-    }
-  ],
-  "sections": [
-    {
-      "name": "UI",
-      "icon": "🖥️",
-      "summary": "Easier to see menu button that avoids game UI (all games).",
-      "changes": [
-        {
-          "type": "changed",
-          "title": "CYVHUB button",
-          "summary": "The CYVHUB menu button is now a solid dark pill with a green outline, so it is easy to see in every game.",
-          "details": "It moves out of the way by itself when the game has UI under it (cash counters, hotbars, buttons), and goes back to the bottom-left once that spot is clear."
+          "title": "Premium: Dashboard Settings",
+          "summary": "A settings button on Full Screen Stats to customize it.",
+          "details": "5 colour themes (Club, Ocean, Sunset, Mint, Mono), choose which cards show, change or turn off the CYVHUB watermark and its motion, solid, glass or clear cards, and 90-110% size. Saved on your PC."
         }
       ]
     }
