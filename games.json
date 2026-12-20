@@ -1,0 +1,145 @@
+{
+  "_help": "Supported games for the Discord bot script post. Upload next to changelog.json on GitHub. status: online, maintenance or patched. Newest first. Optional: \"new\": true or false, \"hidden\": true.",
+  "games": [
+    {
+      "id": "big-haul-tycoon",
+      "name": "Big Haul Tycoon",
+      "icon": "🚚",
+      "status": "online",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "form-a-func-tycoon",
+      "name": "Form A Func Tycoon",
+      "icon": "🎉",
+      "status": "online",
+      "added": "2026-12-19"
+    },
+    {
+      "id": "landlord-empire",
+      "name": "Landlord Empire!",
+      "icon": "🏙️",
+      "status": "online",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "cord-crew",
+      "name": "Cord Crew",
+      "icon": "🔌",
+      "status": "online",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "construction-tycoon",
+      "name": "Construction Tycoon",
+      "icon": "🏗️",
+      "status": "online",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "grow-a-garden-2",
+      "name": "Grow a Garden 2",
+      "icon": "🌱",
+      "status": "online",
+      "added": "2026-10-05"
+    },
+    {
+      "id": "slime-rng",
+      "name": "Slime RNG",
+      "icon": "🟢",
+      "status": "online",
+      "added": "2026-10-05"
+    },
+    {
+      "id": "rebirth-frenzy",
+      "name": "Rebirth Frenzy",
+      "icon": "🔁",
+      "status": "online",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "roll-an-anime",
+      "name": "Roll an Anime",
+      "icon": "🎲",
+      "status": "online",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "airport-tycoon",
+      "name": "Airport Tycoon",
+      "icon": "✈️",
+      "status": "online",
+      "added": "2026-10-05"
+    },
+    {
+      "id": "build-a-gun-army",
+      "name": "Build a Gun Army",
+      "icon": "🔫",
+      "status": "online",
+      "added": "2026-10-05"
+    },
+    {
+      "id": "rivals",
+      "name": "Rivals",
+      "icon": "⚔️",
+      "status": "maintenance",
+      "added": "2026-10-05"
+    },
+    {
+      "id": "murder-mystery-2",
+      "name": "Murder Mystery 2",
+      "icon": "🔪",
+      "status": "online",
+      "added": "2026-11-11"
+    },
+    {
+      "id": "slap-battles",
+      "name": "Slap Battles",
+      "icon": "🖐️",
+      "status": "online",
+      "added": "2026-11-11"
+    },
+    {
+      "id": "jailbreak",
+      "name": "Jailbreak",
+      "icon": "🚓",
+      "status": "online",
+      "added": "2026-11-11"
+    },
+    {
+      "id": "carve-wood",
+      "name": "Carve Wood",
+      "icon": "🪵",
+      "status": "online",
+      "added": "2026-11-11"
+    },
+    {
+      "id": "decay",
+      "name": "Decay",
+      "icon": "🎯",
+      "status": "online",
+      "added": "2026-11-11"
+    },
+    {
+      "id": "knife-vs-gun",
+      "name": "Knife vs Gun",
+      "icon": "🔫",
+      "status": "online",
+      "added": "2026-11-11"
+    },
+    {
+      "id": "chaos-canyon",
+      "name": "Chaos Canyon",
+      "icon": "🏜️",
+      "status": "online",
+      "added": "2026-11-11"
+    },
+    {
+      "id": "adopt-me",
+      "name": "Adopt Me",
+      "icon": "🏠",
+      "status": "online",
+      "added": "2026-11-11"
+    }
+  ]
+}
