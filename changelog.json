@@ -2,47 +2,82 @@
   "name": "CYVHUB",
   "product": "CYVHUB Loader",
   "layout": 2,
-  "version": "1.3.4",
-  "date": "2026-12-20",
-  "headline": "Form A Func v1.0.2: full screen stats",
-  "description": "Form A Func Tycoon v1.0.2 adds Full Screen Stats: a big club dashboard in the game's style that hides all other UI until you press X.",
-  "color": "#EC4899",
+  "version": "1.3.5",
+  "date": "2026-12-21",
+  "headline": "New game: Big Haul Tycoon",
+  "description": "Big Haul Tycoon v1.0.0 is here: auto haul crates onto your trucks, buy upgrades and vehicles, open towns, build the rail siding and open your next franchise, with a Stats tab and Discord webhook.",
+  "color": "#F59E0B",
   "scriptLink": "https://discord.com/channels/1360986140978446356/1361044944592048459",
   "premiumLink": "https://cyvhubweb-2.vercel.app/premium",
   "websiteLink": "https://cyvhubweb-2.vercel.app/",
   "footer": "Thanks for using CYVHUB",
   "loader": {
     "name": "CYVHUB Loader",
-    "version": "1.3.4",
+    "version": "1.3.5",
     "changes": [
       {
-        "type": "changed",
-        "title": "What's new",
-        "summary": "Shows the Form A Func Tycoon v1.0.2 update."
+        "type": "added",
+        "title": "Big Haul Tycoon",
+        "summary": "The loader detects Big Haul Tycoon and loads its script."
       }
     ]
   },
   "games": [
     {
-      "id": "form-a-func-tycoon",
-      "name": "Form A Func Tycoon",
-      "icon": "🎉",
-      "version": "1.0.2",
-      "status": "updated",
+      "id": "big-haul-tycoon",
+      "name": "Big Haul Tycoon",
+      "icon": "🚚",
+      "version": "1.0.0",
+      "status": "new",
       "expanded": true,
-      "summary": "New: Full Screen Stats, and Premium can customize it.",
+      "summary": "New game script: auto haul, upgrades, vehicles, towns, rail and franchise.",
       "changes": [
         {
           "type": "added",
-          "title": "Full Screen Stats",
-          "summary": "A big club dashboard in the game's style, opened from the Overview page of the Stats tab.",
-          "details": "Cash, money per hour, how long until you can afford the next venue, fans, club, progress, what to buy next, this session, staff, and timers for the next gift, Santa, the daily reward and more. It hides all other UI until you press X."
+          "title": "Auto Haul Crates",
+          "summary": "Picks up crates from your yard pile (or the warehouse when it is empty), loads the truck at the bay and sends it out when it is full.",
+          "details": "Auto Send Full Trucks also sends trucks your loaders filled, without moving you."
         },
         {
           "type": "added",
-          "title": "Premium: Dashboard Settings",
-          "summary": "A settings button on Full Screen Stats to customize it.",
-          "details": "5 colour themes (Club, Ocean, Sunset, Mint, Mono), choose which cards show, change or turn off the CYVHUB watermark and its motion, solid, glass or clear cards, and 90-110% size. Saved on your PC."
+          "title": "Upgrades and Vehicles",
+          "summary": "Buys the cheapest upgrade you can pay for and fills empty yard slots with the best vehicle you can afford."
+        },
+        {
+          "type": "added",
+          "title": "Towns",
+          "summary": "Opens the next town as soon as you can pay for it and sends your trucks to the best paying town."
+        },
+        {
+          "type": "added",
+          "title": "Rail and Franchise",
+          "summary": "Builds the rail siding, spends Freight Parts on train upgrades and opens your next franchise when the goal is met.",
+          "details": "Auto Franchise is off by default: it resets your depot for a bigger pay bonus."
+        },
+        {
+          "type": "added",
+          "title": "Rewards",
+          "summary": "Opens mystery crates in your yard and uses free Mega Wheel spins. Never spends Robux."
+        },
+        {
+          "type": "added",
+          "title": "Stats Tab",
+          "summary": "Cash, income, franchise goal, yard pile, warehouse, truck at the bay, fleet, upgrades, towns, rail and session rates."
+        },
+        {
+          "type": "added",
+          "title": "Discord Webhook",
+          "summary": "Progress updates every 5-60 minutes, plus posts when you open a franchise or a town. Use the default or paste your own URLs."
+        },
+        {
+          "type": "added",
+          "title": "Premium: Smart Fleet",
+          "summary": "When your yard is full, trades your cheapest vehicle for one over 3x better and keeps every truck on your best paying town."
+        },
+        {
+          "type": "added",
+          "title": "Premium: Webhook Layouts and Pings",
+          "summary": "Compact, Dashboard and Report layouts, and a ping for your Discord account or a role. Never @everyone."
         }
       ]
     }
