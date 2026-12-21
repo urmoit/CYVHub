@@ -2,10 +2,10 @@
   "name": "CYVHUB",
   "product": "CYVHUB Loader",
   "layout": 2,
-  "version": "1.3.6",
-  "date": "2026-12-21",
-  "headline": "New games: Paint and Hide!, Arsenal and Da Hood, and Murder Mystery 2 remade",
-  "description": "Three new game scripts and a remake. Paint and Hide! auto paints you to match what you hide against. Arsenal has aimbot, silent aim, ESP, hitboxes and gun mods. Da Hood has silent aim, auto stomp, cash aura and farms. Murder Mystery 2 is remade with gun grabbing, coin farm and knife throws.",
+  "version": "1.4.0",
+  "date": "2026-12-22",
+  "headline": "100 new games",
+  "description": "The biggest CYVHUB update so far: 100 new game scripts, from tycoons and farms to escape, merge, RNG and survival games. Run the same loader, it finds your game by itself. Every new script also has a Discord webhook and anti-AFK. Premium adds webhook layouts and pings.",
   "color": "#EC4899",
   "scriptLink": "https://discord.com/channels/1360986140978446356/1361044944592048459",
   "premiumLink": "https://cyvhubweb-2.vercel.app/premium",
@@ -13,198 +13,2738 @@
   "footer": "Thanks for using CYVHUB",
   "loader": {
     "name": "CYVHUB Loader",
-    "version": "1.3.6",
+    "version": "1.4.0",
     "changes": [
       {
         "type": "added",
-        "title": "Paint and Hide!",
-        "summary": "The loader detects Paint and Hide! and loads its script."
-      },
-      {
-        "type": "added",
-        "title": "Arsenal",
-        "summary": "The loader detects Arsenal and loads its script."
-      },
-      {
-        "type": "added",
-        "title": "Da Hood",
-        "summary": "The loader detects Da Hood and loads its script."
+        "title": "100 new games",
+        "summary": "The loader detects all of them and opens the right menu."
       }
     ]
   },
   "games": [
     {
-      "id": "paint-and-hide",
-      "name": "Paint and Hide!",
-      "icon": "🎨",
+      "id": "mini-war",
+      "name": "Mini War",
+      "icon": "🪖",
       "version": "1.0.0",
       "status": "new",
-      "expanded": true,
-      "summary": "New game script: Pixel Scan auto paint, next seeker prediction, player ESP, fling any player and round status.",
+      "expanded": false,
+      "summary": "Auto Collect, Auto Sell at High Price, Quests and Battle Pass, Auto Buy, Black Market, Generals, Research, Auto Conquer, Event Sites and Alien Cores",
       "changes": [
         {
           "type": "added",
-          "title": "Auto Paint",
-          "summary": "Pixel Scan paints each body part like what is right behind it from your view, with a grid of rays per part. Uses the game's own paint so everyone sees it.",
-          "details": "Whole Body style matches the floor or the nearest wall instead. Repaint when the surface changes, every 5 or 10 seconds, or once per round. Paint Now paints you right away."
+          "title": "Collect",
+          "summary": "Auto Collect, Alien Mutations Only, Collect Now, Auto Claim Offline Money"
         },
         {
           "type": "added",
-          "title": "Player ESP",
-          "summary": "Shows every player through walls with highlight, box, tracers, name, role and distance. Seekers are red, hiders are green.",
-          "details": "Wall check shows who is behind a wall, the closest hider turns yellow, F2 turns it on or off. Show all, hiders only or seekers only."
+          "title": "Sell",
+          "summary": "Auto Sell Everything, Auto Sell At High Price, Sell All Now, Sell High Price Crops Now, Sell All Backpack Buildings"
         },
         {
           "type": "added",
-          "title": "Fling",
-          "summary": "Free fling for any player: pick them from a list, or fling the nearest seeker.",
-          "details": "Uses CYVHUB's own fling. The Fling Power slider in the Player tab sets how hard."
+          "title": "Rewards",
+          "summary": "Auto Claim Quests, Auto Claim Battle Pass, Auto Collect Pass Points"
         },
         {
           "type": "added",
-          "title": "Next Seeker",
-          "summary": "Tells you who the next seeker is as soon as the bottle starts spinning, about 4 seconds before the game says it.",
-          "details": "Before the spin it shows your chance and who bought Next Seeker."
+          "title": "Shop",
+          "summary": "Auto Buy, Auto Buy Black Market"
         },
         {
           "type": "added",
-          "title": "Seeker Nearby Alert",
-          "summary": "Shows a message when a seeker comes close while you hide."
+          "title": "Empire",
+          "summary": "Auto Roll Generals, Auto Equip Best Generals, Auto Research, Auto Extract Alien Cores, Extract Held Item"
         },
         {
           "type": "added",
-          "title": "Round Status",
-          "summary": "Phase, time left, hiders left, mode, your role and your wins. Anti-AFK is on by default."
+          "title": "Conquer",
+          "summary": "Send Rockets Too, Auto Conquer, Attack Now, Clear Conquer Queue"
         },
         {
           "type": "added",
-          "title": "Premium: Seeker View and Smart Paint",
-          "summary": "Pixel Scan from the nearest seeker's view, and Smart Paint: legs match the floor, the rest matches the wall."
+          "title": "Event Sites",
+          "summary": "Auto Attack Event Sites, Pause Auto Conquer During Events"
+        },
+        {
+          "type": "added",
+          "title": "Your Bases",
+          "summary": "Auto Give Up Bases"
         }
       ]
     },
     {
-      "id": "arsenal",
-      "name": "Arsenal",
-      "icon": "🔫",
+      "id": "my-anime-mine",
+      "name": "My Anime Mine",
+      "icon": "⛏️",
       "version": "1.0.0",
       "status": "new",
       "expanded": false,
-      "summary": "New game script: aimbot, silent aim, triggerbot, ESP, hitbox expander and gun mods.",
+      "summary": "Auto Mine, Node Priority, Auto Equip Best, Auto Chest, Auto Sell with Filters, Auto Upgrades, Auto Zones and Auto Pickaxes",
       "changes": [
         {
           "type": "added",
-          "title": "Aim",
-          "summary": "Aimbot (hold right mouse or always on, head or body, field of view circle, visible only) and a triggerbot that clicks for you."
+          "title": "Mine",
+          "summary": "Auto Mine, Auto Equip Best, Auto Collect Chest"
         },
         {
           "type": "added",
-          "title": "Silent Aim",
-          "summary": "Your shots go to the enemy nearest your cursor inside the circle, without moving your view.",
-          "details": "Needs an executor with hookfunction and getgc."
+          "title": "Sell",
+          "summary": "Auto Sell, Teleport To Sell Stand, Sell Now"
         },
         {
           "type": "added",
-          "title": "ESP and Hitboxes",
-          "summary": "Enemy ESP with outline, name, health, distance and gun (teammates too if you want), and a hitbox expander."
+          "title": "Upgrades",
+          "summary": "Auto Buy Core Upgrades, Auto Buy Zone Skills"
         },
         {
           "type": "added",
-          "title": "Gun Mods",
-          "summary": "No recoil, no spread, rapid fire, always automatic and infinite ammo."
+          "title": "Zones",
+          "summary": "Auto Unlock Zones, Buy Needed Research"
         },
         {
           "type": "added",
-          "title": "View and Movement",
-          "summary": "Field of view, walk speed, jump power, infinite jump and anti-AFK."
-        },
-        {
-          "type": "added",
-          "title": "Premium: webhook layouts and pings",
-          "summary": "Compact, Dashboard and Report webhook layouts and Discord user or role pings. Free keeps Classic."
+          "title": "Pickaxes",
+          "summary": "Auto Buy Pickaxes"
         }
       ]
     },
     {
-      "id": "da-hood",
-      "name": "Da Hood",
-      "icon": "🏙️",
+      "id": "runaways",
+      "name": "RUNAWAYS",
+      "icon": "🏃",
       "version": "1.0.0",
       "status": "new",
       "expanded": false,
-      "summary": "New game script: silent aim, aimbot, ESP, auto stomp, cash aura and farms.",
+      "summary": "Auto Collect Cash, Auto Crack Safes, Auto Steal Loot, Auto Sell, Kill Aura, Infinite Ammo, Auto Eat, Auto Repair, ESP, Auto Escape, Auto Buy Weapons and Teleports",
       "changes": [
         {
           "type": "added",
-          "title": "Aim",
-          "summary": "Silent aim and aimbot with a field of view circle. Skips your crew and knocked players."
+          "title": "Money",
+          "summary": "Auto Collect Cash, Auto Crack Containers"
         },
         {
           "type": "added",
-          "title": "ESP",
-          "summary": "Player ESP (name, health, armor, distance, gun) and Money ESP for dropped cash."
+          "title": "Loot",
+          "summary": "Auto Steal Loot, Auto Sell At Pawn Shop"
         },
         {
           "type": "added",
           "title": "Combat",
-          "summary": "Auto stomp, auto block, anti stomp, anti slow and anti void."
+          "summary": "Kill Aura, Infinite Ammo, Remove Police Helicopter, Burst Nearby Tires, Break All Glass"
         },
         {
           "type": "added",
-          "title": "Shop and Cash",
-          "summary": "Buy any shop item from the menu, auto armor and a cash aura."
-        },
-        {
-          "type": "added",
-          "title": "Farms and Teleports",
-          "summary": "Lettuce, weights, boxing and stomp farms, and 17 teleports."
-        },
-        {
-          "type": "added",
-          "title": "Premium: Webhook Layouts and Pings",
-          "summary": "Compact, Dashboard and Report layouts and Discord user or role pings. Free keeps Classic."
-        }
-      ]
-    },
-    {
-      "id": "murder-mystery-2",
-      "name": "Murder Mystery 2",
-      "icon": "🔪",
-      "version": "1.0.0",
-      "status": "updated",
-      "expanded": false,
-      "summary": "Remade: role ESP, shoot the murderer, auto grab the gun, coin farm and knife throws.",
-      "changes": [
-        {
-          "type": "changed",
-          "title": "Remade on the new menu",
-          "summary": "The whole script is rebuilt on the current CYVHUB menu."
+          "title": "Survival",
+          "summary": "Auto Eat, Auto Repair Car"
         },
         {
           "type": "added",
           "title": "ESP",
-          "summary": "Role ESP (murderer red, sheriff blue, others green) and Dropped Gun ESP."
+          "summary": "NPC ESP, Cash ESP, Container ESP, Loot ESP, Vehicle ESP, Player ESP, Fullbright"
         },
         {
           "type": "added",
-          "title": "Sheriff",
-          "summary": "Auto shoot the murderer when they are on your screen, and auto grab the dropped gun."
+          "title": "Run",
+          "summary": "Auto Replay, Start New Run Now, Auto Escape South"
         },
         {
           "type": "added",
-          "title": "Murderer",
-          "summary": "Kill Everyone throws your knife at each player, one after another."
+          "title": "Shop",
+          "summary": "Auto Buy Weapons, Refresh Items"
         },
         {
           "type": "added",
-          "title": "Coin Farm",
-          "summary": "Flies to the nearest coin during a round and picks it up."
+          "title": "Teleports",
+          "summary": "Teleport"
+        }
+      ]
+    },
+    {
+      "id": "dragon-adventures",
+      "name": "Dragon Adventures",
+      "icon": "🐉",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Collect Eggs, Auto Water Essence, Auto Sunflower and Instant Prompts",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Eggs",
+          "summary": "Auto Collect Eggs"
         },
         {
           "type": "added",
-          "title": "Movement and webhook",
-          "summary": "Walk speed, jump power, infinite jump, anti-AFK and a Discord webhook.",
-          "details": "Premium adds Compact, Dashboard and Report layouts and Discord user or role pings."
+          "title": "Solstice Event",
+          "summary": "Auto Water Essence, Auto Sunflower"
+        }
+      ]
+    },
+    {
+      "id": "chicken-farm",
+      "name": "Chicken Farm",
+      "icon": "🐔",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Collect Eggs, Auto Deposit, Auto Collect Cash, Auto Buy Chickens, Auto Merge and Auto Upgrade",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Farm",
+          "summary": "Auto Collect Eggs, Remove Collected Eggs, Auto Deposit, Auto Collect Cash"
+        },
+        {
+          "type": "added",
+          "title": "Chickens",
+          "summary": "Auto Buy Chickens, Auto Merge"
+        },
+        {
+          "type": "added",
+          "title": "Upgrades",
+          "summary": "Upgrade Process Level, Upgrade Buy Tier, Claim Group Reward"
+        }
+      ]
+    },
+    {
+      "id": "50-player-bingo",
+      "name": "50 Player BINGO!",
+      "icon": "🎱",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Stamp, Auto Bingo and Auto Buy Card Skins, Chairs, Dances and Stamps",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Bingo",
+          "summary": "Auto Stamp, Auto Bingo"
+        },
+        {
+          "type": "added",
+          "title": "Shop",
+          "summary": "Auto Buy Card Skins, Auto Buy Chairs, Auto Buy Dances, Auto Buy Stamps"
+        }
+      ]
+    },
+    {
+      "id": "speed-monkey-escape",
+      "name": "+1 Speed Monkey Escape",
+      "icon": "🐒",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Win, Auto Treadmill, Auto Rebirth, Auto Speed Upgrades, Auto Items, Auto Trails and Auto Auras",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Auto Win",
+          "summary": "Auto Win"
+        },
+        {
+          "type": "added",
+          "title": "Treadmill",
+          "summary": "Auto Treadmill"
+        },
+        {
+          "type": "added",
+          "title": "Progress",
+          "summary": "Auto Rebirth, Auto Buy Speed Upgrades, Auto Equip Best Upgrade"
+        },
+        {
+          "type": "added",
+          "title": "Shop",
+          "summary": "Auto Buy Items, Auto Equip Best Items, Auto Buy Trails, Auto Buy Auras"
+        }
+      ]
+    },
+    {
+      "id": "merge-a-nuke",
+      "name": "Merge a Nuke!",
+      "icon": "☢️",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Merge, Auto Attack, Target Picker, Auto Upgrades and Auto Rebirth",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Merge",
+          "summary": "Auto Merge"
+        },
+        {
+          "type": "added",
+          "title": "Attack",
+          "summary": "Auto Attack"
+        },
+        {
+          "type": "added",
+          "title": "Upgrades",
+          "summary": "Auto Upgrades, Auto Rebirth"
+        }
+      ]
+    },
+    {
+      "id": "survive-zombie-arena",
+      "name": "Survive Zombie Arena",
+      "icon": "🧟",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Kill Aura, Rapid Fire, Auto Skip Wave, Auto Vote, Auto Replay, Auto Upgrade, Auto Gears and Auto Equip",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Combat",
+          "summary": "Kill Aura, Rapid Fire, Auto Equip Weapon, Hide Game Crosshair"
+        },
+        {
+          "type": "added",
+          "title": "Waves",
+          "summary": "Auto Skip Wave, Auto Next Wave, Auto Replay"
+        },
+        {
+          "type": "added",
+          "title": "Upgrades",
+          "summary": "Auto Upgrade Health, Auto Upgrade Weapon"
+        },
+        {
+          "type": "added",
+          "title": "Gears",
+          "summary": "Auto Use Gears"
+        }
+      ]
+    },
+    {
+      "id": "something-evil-will-happen",
+      "name": "something evil will happen",
+      "icon": "👹",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Enemy ESP, Player ESP, Infinite Energy, No Ragdoll, Walk Speed, Infinite Jump and No Clip",
+      "changes": [
+        {
+          "type": "added",
+          "title": "ESP",
+          "summary": "Enemy ESP, Player ESP"
+        },
+        {
+          "type": "added",
+          "title": "Survival",
+          "summary": "Infinite Energy, No Ragdoll"
+        }
+      ]
+    },
+    {
+      "id": "mansion-tycoon",
+      "name": "Mansion Tycoon",
+      "icon": "🏰",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Collect, Auto Buy Buttons, Auto Buy Mansions and Auto Switch Mansion",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Income",
+          "summary": "Auto Collect Income"
+        },
+        {
+          "type": "added",
+          "title": "Buttons",
+          "summary": "Auto Buy Buttons"
+        },
+        {
+          "type": "added",
+          "title": "Mansions",
+          "summary": "Auto Buy Mansions, Auto Switch Mansion"
+        }
+      ]
+    },
+    {
+      "id": "cowboy-duels",
+      "name": "Cowboy DUELS",
+      "icon": "🤠",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Aimbot, Auto Shoot, Player ESP, Auto Event Coins, Auto Buy Crates and Auto Spin Wheel",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Aim",
+          "summary": "Aimbot, Aim Without Holding, Show Circle, Visible Only, Triggerbot"
+        },
+        {
+          "type": "added",
+          "title": "Auto Shoot",
+          "summary": "Auto Shoot, Wait For Event Coins"
+        },
+        {
+          "type": "added",
+          "title": "ESP",
+          "summary": "Player ESP, Show Everyone"
+        },
+        {
+          "type": "added",
+          "title": "Event Coins",
+          "summary": "Auto Collect Event Coins"
+        },
+        {
+          "type": "added",
+          "title": "Shop",
+          "summary": "Auto Buy Crates, Auto Spin Wheel"
+        }
+      ]
+    },
+    {
+      "id": "cliff-mansion-tycoon",
+      "name": "Cliff Mansion Tycoon",
+      "icon": "🏔️",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Collect Income and Auto Buy Buttons",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Mailbox",
+          "summary": "Auto Collect Income"
+        },
+        {
+          "type": "added",
+          "title": "Buttons",
+          "summary": "Auto Buy Buttons"
+        }
+      ]
+    },
+    {
+      "id": "catch-a-monster",
+      "name": "Catch a Monster",
+      "icon": "👾",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Farm, Enemy Picker, Auto Catch, Auto Heal, Auto Feed, Auto Equip Best, Auto Claim, Monster ESP and Area Teleport",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Farm",
+          "summary": "Auto Farm, Teleport To Target"
+        },
+        {
+          "type": "added",
+          "title": "Catch",
+          "summary": "Auto Catch, Teleport To Catch"
+        },
+        {
+          "type": "added",
+          "title": "Pets",
+          "summary": "Auto Equip Best, Auto Heal Pets, Refresh Pet List, Auto Feed"
+        },
+        {
+          "type": "added",
+          "title": "Rewards",
+          "summary": "Auto Claim Achievements"
+        },
+        {
+          "type": "added",
+          "title": "ESP",
+          "summary": "Monster ESP"
+        }
+      ]
+    },
+    {
+      "id": "dont-steal-the-bobo",
+      "name": "Don't Steal the Bobo",
+      "icon": "🧸",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Steal, Rarity Filters, Auto Collect, Auto Upgrade, Auto Sell, Gear Shop, Auto Rebirth and Free Rewards",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Steal",
+          "summary": "Auto Steal, Auto Return To Base, Return To Base"
+        },
+        {
+          "type": "added",
+          "title": "Base",
+          "summary": "Auto Collect Money, Auto Equip Best, Auto Upgrade Plot, Auto Rebirth, Auto Upgrade Bobos"
+        },
+        {
+          "type": "added",
+          "title": "Sell",
+          "summary": "Auto Sell, Sell All Bobos"
+        },
+        {
+          "type": "added",
+          "title": "Shop And Rewards",
+          "summary": "Auto Buy Gear, Auto Claim Free Rewards"
+        }
+      ]
+    },
+    {
+      "id": "wings-for-brainrots",
+      "name": "+1 Wings for Brainrots",
+      "icon": "🪽",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Collect Brainrots, Rarity And Mutation Filters, Auto Equip Best, Auto Upgrades, Auto Base and Auto Rebirth",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Brainrots",
+          "summary": "Auto Collect Brainrots, Auto Equip Best, Teleport To Base"
+        },
+        {
+          "type": "added",
+          "title": "Upgrades",
+          "summary": "Auto Buy Upgrades, Auto Upgrade Brainrots, Auto Upgrade Base, Auto Rebirth"
+        }
+      ]
+    },
+    {
+      "id": "aura-per-click",
+      "name": "+1 Aura Per Click",
+      "icon": "✨",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Wins, Auto Click, Auto Train, Auto Upgrades, Auto Rebirth, Auto Wheel and Auto Eggs",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Farm",
+          "summary": "Auto Wins, Auto Click, Auto Train"
+        },
+        {
+          "type": "added",
+          "title": "Shop",
+          "summary": "Auto Buy Upgrades, Auto Open Eggs"
+        },
+        {
+          "type": "added",
+          "title": "Progress",
+          "summary": "Auto Rebirth, Auto Wheel Spin"
+        }
+      ]
+    },
+    {
+      "id": "speed-evolve",
+      "name": "+1 Speed Evolve",
+      "icon": "💨",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Train, Auto Win, Auto Evolve, Best Creature, Auto Worlds, Auto Trails, Auto Auras, Item Shop and Auto Rebirth",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Farm",
+          "summary": "Auto Win, Auto Train"
+        },
+        {
+          "type": "added",
+          "title": "Progress",
+          "summary": "Auto Evolve, Auto Use Best Creature, Auto Rebirth, Auto Next World"
+        },
+        {
+          "type": "added",
+          "title": "Shop",
+          "summary": "Auto Buy Speed Upgrade, Auto Best Trail, Auto Best Aura, Auto Buy Items, Auto Equip Best Items"
+        }
+      ]
+    },
+    {
+      "id": "dmg-per-revive",
+      "name": "+1 DMG Per Revive",
+      "icon": "💥",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Stages, Reaper Teleport, Cursed King, Death King, Death Tower, Auto Rebirth and Best Title",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Stages",
+          "summary": "Auto Stages, Auto Reaper"
+        },
+        {
+          "type": "added",
+          "title": "Bosses",
+          "summary": "Auto Cursed King, Auto Death King, Auto Death Tower"
+        },
+        {
+          "type": "added",
+          "title": "Progress",
+          "summary": "Auto Rebirth"
+        }
+      ]
+    },
+    {
+      "id": "build-a-zoo",
+      "name": "Build a Zoo",
+      "icon": "🦁",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Buy Eggs, Egg Filters, Auto Place, Auto Hatch, Auto Coins, Auto Tiles, Auto Feed, Auto Replace and Auto Sell",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Eggs",
+          "summary": "Auto Buy Eggs, Auto Place Eggs, Auto Hatch Eggs"
+        },
+        {
+          "type": "added",
+          "title": "Zoo",
+          "summary": "Auto Claim Coins, Auto Buy Tiles"
+        },
+        {
+          "type": "added",
+          "title": "Pets",
+          "summary": "Auto Feed Pets, Auto Replace Pets, Auto Sell All Pets, Auto Sell All Eggs"
+        }
+      ]
+    },
+    {
+      "id": "re-heads-please",
+      "name": "RE:Heads, Please!",
+      "icon": "🗿",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Flip, Auto Upgrade, Auto Enchant, Coin Gacha, Accessory Gacha, Spinning Wheel, Coin Shop, Ruined Station, Codes and Teleports",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Coin Flip",
+          "summary": "Auto Flip, Auto Upgrade, Auto Enchant"
+        },
+        {
+          "type": "added",
+          "title": "Gacha",
+          "summary": "Auto Coin Gacha, Auto Accessory Gacha, Auto Buy Tickets, Auto Spinning Wheel"
+        },
+        {
+          "type": "added",
+          "title": "Coin Shop",
+          "summary": "Auto Coin Shop, Equip Coin, Refresh Coins"
+        },
+        {
+          "type": "added",
+          "title": "Ruined Station",
+          "summary": "Auto Sell Items, Auto Craft, Auto Station Upgrades"
+        },
+        {
+          "type": "added",
+          "title": "Items And Codes",
+          "summary": "Use Item, Spawn Skateboard"
+        },
+        {
+          "type": "added",
+          "title": "Teleports",
+          "summary": "Teleport"
+        }
+      ]
+    },
+    {
+      "id": "tropical-resort-tycoon-2",
+      "name": "Tropical Resort Tycoon 2",
+      "icon": "🏝️",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Collect Money and Auto Buy Buttons",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Money",
+          "summary": "Auto Collect Money"
+        },
+        {
+          "type": "added",
+          "title": "Buttons",
+          "summary": "Auto Buy Buttons"
+        }
+      ]
+    },
+    {
+      "id": "build-a-cart",
+      "name": "Build A Cart",
+      "icon": "🛒",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Drive, Drive Speed, Auto Sell, Keep Rarities, Auto Shop, Cart Upgrades, Auto Spin and Auto Rebirth",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Drive",
+          "summary": "Auto Drive"
+        },
+        {
+          "type": "added",
+          "title": "Sell",
+          "summary": "Auto Sell"
+        },
+        {
+          "type": "added",
+          "title": "Shop",
+          "summary": "Auto Buy Parts, Auto Cart Upgrades"
+        },
+        {
+          "type": "added",
+          "title": "Progress",
+          "summary": "Auto Spin Wheel, Auto Rebirth"
+        }
+      ]
+    },
+    {
+      "id": "build-a-solar-farm",
+      "name": "Build A Solar Farm",
+      "icon": "☀️",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Roll, Auto Buy Panels, Auto Place, Auto Energy, Auto Cash, Auto Generator, Auto Land and Daily Reward",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Rolling",
+          "summary": "Auto Roll, Auto Buy Panels, Buy Unwanted Panels Too"
+        },
+        {
+          "type": "added",
+          "title": "Plot",
+          "summary": "Auto Place Panels, Auto Buy Land"
+        },
+        {
+          "type": "added",
+          "title": "Energy",
+          "summary": "Auto Collect Energy, Auto Deposit Energy, Auto Collect Cash, Auto Upgrade Generator, Auto Daily Reward, Teleport To Plot"
+        }
+      ]
+    },
+    {
+      "id": "drill-blocks-for-brainrots",
+      "name": "Drill Blocks for Brainrots",
+      "icon": "🔩",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Collect Brainrots, Auto Money, Auto Upgrades, Auto Drills, Auto Rebirth, Auto Sell and Auto Base Upgrade",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Brainrots",
+          "summary": "Auto Collect Brainrots, Auto Collect Money"
+        },
+        {
+          "type": "added",
+          "title": "Upgrades",
+          "summary": "Auto Buy Upgrades, Auto Buy Drills, Auto Upgrade Base, Auto Rebirth"
+        },
+        {
+          "type": "added",
+          "title": "Sell",
+          "summary": "Auto Sell, Take From Base First"
+        }
+      ]
+    },
+    {
+      "id": "build-a-pet-factory",
+      "name": "Build A Pet Factory",
+      "icon": "🏭",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Buy Buildings, Auto Collect Cash, Auto Claim, Auto Rebirth and Clear Plot",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Buildings",
+          "summary": "Auto Buy Buildings"
+        },
+        {
+          "type": "added",
+          "title": "Factory",
+          "summary": "Auto Collect Cash, Auto Claim, Auto Rebirth, Clear Plot"
+        }
+      ]
+    },
+    {
+      "id": "tongue-escape",
+      "name": "+1 Tongue Escape",
+      "icon": "👅",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Wins, Auto Train, Auto Rebirth, Daily Reward, Auto Tongues and Auto Trails",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Farm",
+          "summary": "Auto Wins, Auto Train"
+        },
+        {
+          "type": "added",
+          "title": "Progress",
+          "summary": "Auto Rebirth, Auto Daily Reward"
+        },
+        {
+          "type": "added",
+          "title": "Shop",
+          "summary": "Auto Buy Tongues, Auto Buy Trails"
+        }
+      ]
+    },
+    {
+      "id": "case-paradise",
+      "name": "Case Paradise",
+      "icon": "💼",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Open Cases, Auto Sell, Auto Upgrader, Auto Bank, Auto Gifts and Auto Index",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Cases",
+          "summary": "Auto Open Cases"
+        },
+        {
+          "type": "added",
+          "title": "Sell",
+          "summary": "Auto Sell"
+        },
+        {
+          "type": "added",
+          "title": "Bank",
+          "summary": "Move To Bank"
+        },
+        {
+          "type": "added",
+          "title": "Upgrader",
+          "summary": "Auto Upgrade Items"
+        },
+        {
+          "type": "added",
+          "title": "Rewards",
+          "summary": "Auto Claim Gifts, Auto Claim Index"
+        }
+      ]
+    },
+    {
+      "id": "penthouse-tycoon",
+      "name": "Penthouse Tycoon",
+      "icon": "🌆",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Collect Money, Auto Buy Buttons and Price Limit",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Money",
+          "summary": "Auto Collect Money"
+        },
+        {
+          "type": "added",
+          "title": "Buttons",
+          "summary": "Auto Buy Buttons, Teleport To Buttons"
+        }
+      ]
+    },
+    {
+      "id": "fat-per-click",
+      "name": "+1 Fat Per Click",
+      "icon": "🍔",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Click, Auto Win, Best Table, Auto Food, Auto Upgrades, Auto Boosts, Auto Hatch, Best Pets, Titles and Auto Rebirth",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Farm",
+          "summary": "Auto Click, Auto Win, Auto Best Table, Auto Rebirth"
+        },
+        {
+          "type": "added",
+          "title": "Shop",
+          "summary": "Auto Best Food, Auto Buy Upgrades, Auto Buy Boosts"
+        },
+        {
+          "type": "added",
+          "title": "Pets",
+          "summary": "Auto Hatch, Auto Equip Best Pets"
+        },
+        {
+          "type": "added",
+          "title": "Titles",
+          "summary": "Auto Roll Titles, Auto Equip Best Title"
+        }
+      ]
+    },
+    {
+      "id": "oil-empire",
+      "name": "Oil Empire",
+      "icon": "🛢️",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Collect Gas, Auto Sell Gas, Auto Buy, Auto Place, Auto Sell Buildings and Auto Zones",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Gas",
+          "summary": "Auto Collect Gas, Only Full Refineries, Auto Sell Gas"
+        },
+        {
+          "type": "added",
+          "title": "Shop",
+          "summary": "Auto Buy Drills, Auto Buy Refineries, Auto Buy Totems, Auto Buy Decorations, Auto Buy Zones"
+        },
+        {
+          "type": "added",
+          "title": "Building",
+          "summary": "Auto Place Drills, Auto Place Refineries, Auto Sell Drills, Auto Sell Refineries"
+        }
+      ]
+    },
+    {
+      "id": "pickaxe-tycoon",
+      "name": "Pickaxe Tycoon",
+      "icon": "⛏️",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Pickup, Auto Deposit, Auto Collect Money, Auto Merge, Auto Upgrade, Auto Buy and Auto Chests",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Loot",
+          "summary": "Auto Pickup Loot, Auto Deposit, Auto Collect Money"
+        },
+        {
+          "type": "added",
+          "title": "Pickaxes",
+          "summary": "Auto Merge, Auto Upgrade, Auto Buy Pickaxes"
+        },
+        {
+          "type": "added",
+          "title": "Chests",
+          "summary": "Auto Open Chests, Drop Chests You Can't Afford"
+        }
+      ]
+    },
+    {
+      "id": "power-per-click",
+      "name": "+1 Power Per Click",
+      "icon": "💪",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Win, Auto Click, Auto Train, Auto Rebirth, Auto Eggs, Auto Boosts, Auto Swords, Best Pet and Titles",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Farm",
+          "summary": "Auto Win, Auto Click, Auto Train, Auto Rebirth"
+        },
+        {
+          "type": "added",
+          "title": "Eggs And Pets",
+          "summary": "Auto Hatch Eggs, Auto Equip Best Pets"
+        },
+        {
+          "type": "added",
+          "title": "Shop",
+          "summary": "Auto Buy Boosts, Auto Buy Swords"
+        },
+        {
+          "type": "added",
+          "title": "Titles",
+          "summary": "Auto Roll Titles, Auto Equip Best Title"
+        }
+      ]
+    },
+    {
+      "id": "heroes-rng",
+      "name": "Heroes RNG",
+      "icon": "🦸",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Roll, Kill Aura, Auto Loot, World Boss, Best Heroes, Auto Upgrades, Auto Prestige and Auto Zones",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Farm",
+          "summary": "Auto Roll, Kill Aura, Auto Collect XP And Gold, Auto World Boss, Follow Enemies"
+        },
+        {
+          "type": "added",
+          "title": "Heroes",
+          "summary": "Auto Equip Best Heroes, Hide New Hero Popup"
+        },
+        {
+          "type": "added",
+          "title": "Upgrades",
+          "summary": "Auto Buy Upgrades, Auto Buy Prestige Upgrades, Auto Prestige"
+        },
+        {
+          "type": "added",
+          "title": "Zones",
+          "summary": "Auto Unlock Zones, Auto Go To Best Zone"
+        }
+      ]
+    },
+    {
+      "id": "merge-and-dig-simulator",
+      "name": "Merge & Dig Simulator!",
+      "icon": "🕳️",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Dig, Auto Leave, Auto Buy Pickaxe, Auto Merge, Best Pickaxes, Auto Gifts, Auras, Upgrades, Eggs and Auto Rebirth",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Dig",
+          "summary": "Auto Dig, Auto Leave"
+        },
+        {
+          "type": "added",
+          "title": "Merge",
+          "summary": "Auto Buy Pickaxe, Auto Merge, Auto Equip Best, Auto Open Gifts"
+        },
+        {
+          "type": "added",
+          "title": "Shop",
+          "summary": "Auto Buy Auras, Auto Buy Upgrades, Auto Open Eggs, Auto Rebirth"
+        }
+      ]
+    },
+    {
+      "id": "collect-the-alphabet",
+      "name": "Collect The Alphabet",
+      "icon": "🔤",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Buy Packs, Special Shop, Auto Place, Auto Open, Auto Drop Off, Auto Money, Auto Upgrades and Auto Sell",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Packs",
+          "summary": "Auto Buy Packs, Auto Buy Special Packs, Auto Place Packs, Auto Open Packs"
+        },
+        {
+          "type": "added",
+          "title": "Money",
+          "summary": "Auto Drop Off, Auto Collect Money, Auto Buy Upgrades"
+        },
+        {
+          "type": "added",
+          "title": "Sell",
+          "summary": "Auto Sell Letters"
+        }
+      ]
+    },
+    {
+      "id": "break-walls-for-brainrots",
+      "name": "Break Walls for Brainrots!",
+      "icon": "🧱",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Break Walls, Auto Collect Brainrots, Auto Money, Auto Place, Replace Worse, Auto Upgrades, Auto Pickaxe and Auto Rebirth",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Farm",
+          "summary": "Auto Break Walls, Auto Collect Brainrots, Auto Collect Money"
+        },
+        {
+          "type": "added",
+          "title": "Base",
+          "summary": "Auto Place, Auto Replace Worse, Auto Upgrade Brainrots, Auto Buy Upgrades, Auto Buy Pickaxe, Auto Rebirth"
+        }
+      ]
+    },
+    {
+      "id": "merge-a-spinner",
+      "name": "Merge a Spinner!",
+      "icon": "🌀",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Buy, Auto Merge, Auto Place, Replace Worse, Upgrade Tier, Auto Fight, Auto Retry and Auto Rebirth",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Spinners",
+          "summary": "Auto Buy Spinner, Auto Upgrade Tier, Auto Merge, Auto Place Spinners, Auto Replace Worse"
+        },
+        {
+          "type": "added",
+          "title": "Fights",
+          "summary": "Auto Start Fights, Auto Retry, Auto Rebirth"
+        }
+      ]
+    },
+    {
+      "id": "cut-grass-adventure",
+      "name": "+1 Cut Grass Adventure",
+      "icon": "🌿",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Click, Auto Train, Auto Rebirth, Auto Loot, Auto Sell, Auto Relics, Auto Cutters, Auto Auras and Auto Upgrades",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Train",
+          "summary": "Auto Click, Auto Train, Auto Rebirth"
+        },
+        {
+          "type": "added",
+          "title": "Loot",
+          "summary": "Auto Collect Loot"
+        },
+        {
+          "type": "added",
+          "title": "Sell",
+          "summary": "Auto Sell Loot, Sell All Now"
+        },
+        {
+          "type": "added",
+          "title": "Relics",
+          "summary": "Auto Craft Relics, Keep Relic Ingredients"
+        },
+        {
+          "type": "added",
+          "title": "Shop",
+          "summary": "Auto Buy Cutters, Auto Buy Auras, Auto Buy Upgrades"
+        }
+      ]
+    },
+    {
+      "id": "build-base-to-survive-verity",
+      "name": "Build Base to Survive VERITY",
+      "icon": "🛖",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Shoot, Aimbot, Enemy ESP, Auto Waves, Auto Claim, Auto Blocks, Auto Traps, Gun Crates and Auto Rebirth",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Combat",
+          "summary": "Auto Shoot, Enemy ESP"
+        },
+        {
+          "type": "added",
+          "title": "Aim",
+          "summary": "Aimbot, Aim Without Holding, Show Circle, Visible Only, Triggerbot"
+        },
+        {
+          "type": "added",
+          "title": "Waves",
+          "summary": "Auto Start Wave, Auto End Run, Auto Claim Reward, Auto Rebirth"
+        },
+        {
+          "type": "added",
+          "title": "Shop",
+          "summary": "Auto Buy Blocks, Auto Buy Traps, Auto Buy Gun Crates"
+        }
+      ]
+    },
+    {
+      "id": "cake-mountain",
+      "name": "Cake Mountain",
+      "icon": "🎂",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Eat, Auto Farm Cakes, Rarity Filter, Auto Sell, Auto Flush, Auto Upgrades and Auto Spoon",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Eat",
+          "summary": "Auto Eat, Auto Flush"
+        },
+        {
+          "type": "added",
+          "title": "Cakes",
+          "summary": "Auto Farm Cakes, Auto Sell"
+        },
+        {
+          "type": "added",
+          "title": "Shop",
+          "summary": "Auto Buy Upgrades, Auto Buy Spoon"
+        }
+      ]
+    },
+    {
+      "id": "bid-for-soccer-cards",
+      "name": "Bid For Soccer Cards!",
+      "icon": "⚽",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Join, Auto Bid, Leave Bad Tables, Index Cards, Auto Spin, Auto Luck, Best Chair, Tokens, Auto Cash, Auto Sell and Auto Rebirth",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Auction",
+          "summary": "Auto Join Auction, Leave Weak Tables"
+        },
+        {
+          "type": "added",
+          "title": "Bidding",
+          "summary": "Auto Bid, Always Bid On New Cards"
+        },
+        {
+          "type": "added",
+          "title": "Luck",
+          "summary": "Auto Spin Wheel, Auto Buy Luck, Auto Best Chair, Auto Use Tokens"
+        },
+        {
+          "type": "added",
+          "title": "Cards",
+          "summary": "Auto Collect Cash, Auto Equip Best, Auto Rebirth, Claim Offline Earnings, Auto Sell Rarities, Auto Sell Low Earners"
+        }
+      ]
+    },
+    {
+      "id": "kick-ball-to-space",
+      "name": "Kick Ball to Space",
+      "icon": "🚀",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Kick, Auto Click, Auto Rebirth, Auto Upgrades, Best Legends, Auto Packs, Ball Shop, Jersey Shop and Tracks Shop",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Farm",
+          "summary": "Auto Kick, Auto Click, Auto Rebirth, Auto Buy Upgrades, Auto Equip Best Legends"
+        },
+        {
+          "type": "added",
+          "title": "Shops",
+          "summary": "Auto Buy Packs, Auto Buy Balls, Auto Buy Jerseys, Auto Buy Tracks"
+        }
+      ]
+    },
+    {
+      "id": "my-flower-shop",
+      "name": "My Flower Shop",
+      "icon": "💐",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Plant, Auto Harvest, Auto Stock, Auto Bouquets, Auto Checkout, Auto Buy, Auto Upgrades, Hire Staff and Auto Build",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Farm",
+          "summary": "Auto Plant Seeds, Auto Harvest"
+        },
+        {
+          "type": "added",
+          "title": "Shop Floor",
+          "summary": "Auto Stock Flowers, Auto Make Bouquets, Auto Place Bouquets, Auto Checkout"
+        },
+        {
+          "type": "added",
+          "title": "Buy",
+          "summary": "Auto Buy Seeds, Auto Buy Supplies, Auto Buy Decorations"
+        },
+        {
+          "type": "added",
+          "title": "Upgrades",
+          "summary": "Auto Buy Upgrades, Auto Hire Staff"
+        },
+        {
+          "type": "added",
+          "title": "Build",
+          "summary": "Auto Build Planters, Auto Build Displays"
+        }
+      ]
+    },
+    {
+      "id": "long-arm-toy-escape",
+      "name": "+1 Long Arm Toy Escape!",
+      "icon": "🦾",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Win, Stage Picker, Auto Rebirth and Auto Buy Arm Pads",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Farm",
+          "summary": "Auto Win, Auto Rebirth, Auto Buy Arm Pads"
+        }
+      ]
+    },
+    {
+      "id": "my-moo-farm",
+      "name": "My Moo Farm",
+      "icon": "🐄",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Milk, Auto Sell Milk, Auto Collect Money, Auto Buy Seeds, Auto Buy Items, Auto Buy Cows and Auto Upgrades",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Farm",
+          "summary": "Auto Milk Cows, Auto Collect Money, Auto Sell Milk"
+        },
+        {
+          "type": "added",
+          "title": "Shop",
+          "summary": "Auto Buy Seeds, Auto Buy Items, Auto Buy Cows"
+        },
+        {
+          "type": "added",
+          "title": "Upgrades",
+          "summary": "Auto Buy Upgrades"
+        }
+      ]
+    },
+    {
+      "id": "become-a-billionaire",
+      "name": "Become a Billionaire",
+      "icon": "💰",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Collect, Auto Buy Characters, Auto Place, Auto Floors, Auto Merge, Auto Perks and Auto Rebirth",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Money",
+          "summary": "Auto Collect Money, Go Back After"
+        },
+        {
+          "type": "added",
+          "title": "Characters",
+          "summary": "Auto Buy Characters, Auto Place Characters, Auto Buy Floors"
+        },
+        {
+          "type": "added",
+          "title": "Merge",
+          "summary": "Auto Merge"
+        },
+        {
+          "type": "added",
+          "title": "Rebirth",
+          "summary": "Auto Buy Perks, Auto Rebirth"
+        }
+      ]
+    },
+    {
+      "id": "defend-your-plushie",
+      "name": "Defend Your Plushie! TD",
+      "icon": "🧸",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Kill Aura, Auto Fight, Auto Wave, Auto Buy Turrets, Blocks, Plushies, Crates, Auto Place and Auto Replace",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Fight",
+          "summary": "Kill Aura, Auto Start Fight, Auto Wave"
+        },
+        {
+          "type": "added",
+          "title": "Shop",
+          "summary": "Auto Buy Turrets, Auto Buy Blocks, Auto Buy Plushies, Auto Buy Crates"
+        },
+        {
+          "type": "added",
+          "title": "Turrets",
+          "summary": "Auto Place Turrets, Auto Replace Turrets"
+        }
+      ]
+    },
+    {
+      "id": "speed-ninja-keyboard-escape",
+      "name": "+1 Speed Ninja Keyboard Escape",
+      "icon": "🥷",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Win, Auto Treadmill, Auto Rebirth, Lucky Blocks, Buy Treadmills, Katanas, Outfits, Trails and Steps",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Farm",
+          "summary": "Auto Win, Auto Best Treadmill, Auto Rebirth, Auto Open Lucky Blocks"
+        },
+        {
+          "type": "added",
+          "title": "Shop",
+          "summary": "Auto Buy Treadmills, Auto Buy Katanas, Auto Buy Outfits, Auto Buy Trails, Auto Buy Steps"
+        },
+        {
+          "type": "added",
+          "title": "Equip Best",
+          "summary": "Best Step, Best Katana, Best Outfit"
+        }
+      ]
+    },
+    {
+      "id": "poor-to-rich",
+      "name": "+1 Poor To Rich",
+      "icon": "🤑",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Win, Win Mode, Auto Train, Auto Rebirth, Best Trails and Best Tools",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Farm",
+          "summary": "Auto Win, Auto Train, Auto Rebirth"
+        },
+        {
+          "type": "added",
+          "title": "Shop",
+          "summary": "Auto Best Trails, Auto Best Tools"
+        }
+      ]
+    },
+    {
+      "id": "slap-to-survive",
+      "name": "Slap to Survive",
+      "icon": "🖐️",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Farm, 4 Farm Methods, Monster ESP, Best Weapon, Auto Buy Weapons and Auto Quests",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Farm",
+          "summary": "Auto Farm, Monster ESP"
+        },
+        {
+          "type": "added",
+          "title": "Weapons",
+          "summary": "Auto Equip Best Weapon, Auto Buy Weapons, Auto Claim Quests"
+        }
+      ]
+    },
+    {
+      "id": "dino-evolution",
+      "name": "+1 Dino Evolution",
+      "icon": "🦕",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Farm Stage, Auto Click, Auto Train, Auto Rebirth, Best Dino, Auto Aura, Best Pets, Best Items and Auto Hatch",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Farm",
+          "summary": "Auto Click, Auto Farm Stage, Auto Rebirth, Auto Train"
+        },
+        {
+          "type": "added",
+          "title": "Shop",
+          "summary": "Auto Best Dino, Auto Best Aura, Auto Equip Best Pets, Auto Equip Best Items"
+        },
+        {
+          "type": "added",
+          "title": "Eggs",
+          "summary": "Auto Hatch"
+        }
+      ]
+    },
+    {
+      "id": "break-tape-for-brainrots",
+      "name": "Break Tape For Brainrots",
+      "icon": "📼",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Collect Brainrots, Rarity Filter, Auto Money, Upgrade Brainrots, Auto Floors, Auto Power, Auto Speed, Auto Tools and Auto Rebirth",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Brainrots",
+          "summary": "Auto Collect Brainrots, Go To Base"
+        },
+        {
+          "type": "added",
+          "title": "Base",
+          "summary": "Auto Collect Money, Auto Upgrade Brainrots, Auto Buy Floors"
+        },
+        {
+          "type": "added",
+          "title": "Upgrades",
+          "summary": "Auto Buy Power, Auto Buy Speed, Auto Best Tool, Auto Rebirth"
+        }
+      ]
+    },
+    {
+      "id": "cars-vs-tape",
+      "name": "Cars VS Tape",
+      "icon": "🚗",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Win, x10 Win Pads, Best Treadmill, Auto Rebirth, Best Car, Buy Cars, Best Title and Buy Titles",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Farm",
+          "summary": "Auto Win, Use x10 Pads, Auto Rebirth, Auto Best Treadmill"
+        },
+        {
+          "type": "added",
+          "title": "Cars",
+          "summary": "Auto Equip Best Car, Auto Buy Best Car"
+        },
+        {
+          "type": "added",
+          "title": "Titles",
+          "summary": "Auto Equip Best Title, Auto Buy Best Title"
+        }
+      ]
+    },
+    {
+      "id": "roll-for-chiikawa",
+      "name": "Roll for Chiikawa !",
+      "icon": "🎲",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Roll, Auto Place Best, Auto Rebirth, Auto Upgrades, Auto Unlock Slots and Auto Craft",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Roll",
+          "summary": "Auto Roll, Auto Place Best"
+        },
+        {
+          "type": "added",
+          "title": "Progress",
+          "summary": "Auto Rebirth, Auto Buy Upgrades, Auto Unlock Slots"
+        },
+        {
+          "type": "added",
+          "title": "Craft",
+          "summary": "Auto Craft"
+        }
+      ]
+    },
+    {
+      "id": "cook-and-sell",
+      "name": "Cook & Sell!",
+      "icon": "🍳",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Cook, Auto Place Food, Auto Cashier, Auto Buy Ingredients, Auto Upgrades and Auto Hire",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Kitchen",
+          "summary": "Auto Cook, Auto Place Food"
+        },
+        {
+          "type": "added",
+          "title": "Service",
+          "summary": "Auto Cashier, Auto Hire Cashier"
+        },
+        {
+          "type": "added",
+          "title": "Shop",
+          "summary": "Auto Buy Ingredients, Auto Buy Upgrades"
+        }
+      ]
+    },
+    {
+      "id": "merge-a-dino",
+      "name": "Merge a Dino",
+      "icon": "🦖",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Merge, Auto Rebirth, Auto Upgrades and Auto Lock Base",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Dinos",
+          "summary": "Auto Merge, Go Back After, Auto Rebirth"
+        },
+        {
+          "type": "added",
+          "title": "Base",
+          "summary": "Auto Buy Upgrades, Auto Lock Base"
+        }
+      ]
+    },
+    {
+      "id": "tall-to-escape",
+      "name": "+1 Tall to Escape",
+      "icon": "📏",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Win, Auto Train, Auto Rebirth, Auto Spin, Auto Food, Auto Aura and Auto Pets",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Farm",
+          "summary": "Auto Win, Auto Train, Auto Rebirth, Auto Spin Wheel"
+        },
+        {
+          "type": "added",
+          "title": "Shop",
+          "summary": "Auto Buy Food, Auto Buy Auras, Auto Buy Pets, Equip Best Pets"
+        }
+      ]
+    },
+    {
+      "id": "parkour-pandemic",
+      "name": "Parkour Pandemic",
+      "icon": "🤸",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Survive, Auto Beacons, Extra Disasters, Auto Buy Gear and Daily Rewards",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Survive",
+          "summary": "Auto Survive, Auto Beacons, Teleport To Border"
+        },
+        {
+          "type": "added",
+          "title": "Shop",
+          "summary": "Auto Buy Extra Disasters, Auto Buy Gear, Auto Daily Reward"
+        }
+      ]
+    },
+    {
+      "id": "missiles-vs-cities",
+      "name": "Missiles vs Cities",
+      "icon": "🚀",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Collect, Auto Upgrade, Auto Attack, Target Player, Target District, Counter Attack, Jets, Navy and Naval Crates",
+      "changes": [
+        {
+          "type": "added",
+          "title": "City",
+          "summary": "Auto Collect Money, Auto Upgrade City, Auto Gold Carts, Auto Gem Carts"
+        },
+        {
+          "type": "added",
+          "title": "Attack",
+          "summary": "Auto Attack, Only This Target, Auto Barrage, Auto EMP, Auto Rail Gun, Auto Nuke Silo, Auto Orbital Cannon, Auto Jets, Auto Counter Attack, Teleport To Target, Teleport Home"
+        },
+        {
+          "type": "added",
+          "title": "Navy",
+          "summary": "Auto Upgrade Ships, Auto Send Ships, Auto Buy Naval Crates"
+        }
+      ]
+    },
+    {
+      "id": "my-dino-park",
+      "name": "My Dino Park!",
+      "icon": "🦖",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Place Eggs, Auto Open Eggs, Auto Buy Eggs, Auto Packs, Auto Terrain, Auto Rebirth, Decor, Merchant and Fusion",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Eggs",
+          "summary": "Auto Place, Also Place Dinos, Auto Open Eggs, Auto Buy Eggs"
+        },
+        {
+          "type": "added",
+          "title": "Park",
+          "summary": "Auto Buy Terrain, Auto Rebirth, Auto Buy Packs"
+        },
+        {
+          "type": "added",
+          "title": "Decor",
+          "summary": "Auto Buy Decor, Auto Place Decor"
+        },
+        {
+          "type": "added",
+          "title": "Merchant and Fusion",
+          "summary": "Auto Sell To Merchant, Auto Fuse, Auto Collect Fusion"
+        }
+      ]
+    },
+    {
+      "id": "get-fat-to-break-tape",
+      "name": "Get Fat to Break Tape",
+      "icon": "🍩",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Feed, Auto Tape, Auto Win, Auto Rebirth, Spin Wheel, Achievements, Food, Trails, Auras, Eggs, Pets and Worlds",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Farm",
+          "summary": "Auto Feed, Auto Break Tape, Auto Win, Auto Rebirth, Auto Spin Wheel"
+        },
+        {
+          "type": "added",
+          "title": "Shop",
+          "summary": "Auto Buy Food, Auto Use Best Food, Auto Buy Trail, Auto Use Best Trail, Auto Buy Aura, Auto Use Best Aura"
+        },
+        {
+          "type": "added",
+          "title": "Eggs and Pets",
+          "summary": "Auto Hatch, Auto Equip Best Pets, Auto Delete Pets"
+        },
+        {
+          "type": "added",
+          "title": "Worlds",
+          "summary": "Auto Unlock Worlds, Teleport To World"
+        }
+      ]
+    },
+    {
+      "id": "make-a-drill-farm",
+      "name": "Make a Drill Farm",
+      "icon": "🛠️",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Roll, Auto Buy, Rarity Filter, Collect Ores, Deposit Ores, Auto Place, Auto Replace and Auto Tiles",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Roll",
+          "summary": "Auto Roll, Auto Buy Rolled"
+        },
+        {
+          "type": "added",
+          "title": "Ores",
+          "summary": "Auto Collect Ores, Auto Deposit Ores"
+        },
+        {
+          "type": "added",
+          "title": "Farm",
+          "summary": "Auto Place Drills, Auto Replace Drills, Auto Buy Tiles"
+        }
+      ]
+    },
+    {
+      "id": "stream-a-cheese-pull",
+      "name": "Stream A Cheese Pull!",
+      "icon": "🧀",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Stream, Auto Buy Crate, Auto Open Crate, Auto Place, Mystery Boxes, Auto Rebirth, Claim Index and Auto Expand",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Stream",
+          "summary": "Auto Stream, Auto Mystery Boxes"
+        },
+        {
+          "type": "added",
+          "title": "Crates",
+          "summary": "Auto Buy Crate, Auto Unlock Next Crate, Auto Open Crates, Auto Place Crates, Auto Place Desks"
+        },
+        {
+          "type": "added",
+          "title": "Progress",
+          "summary": "Auto Rebirth, Auto Claim Index, Auto Expand Plot"
+        }
+      ]
+    },
+    {
+      "id": "merge-a-squishy",
+      "name": "Merge a Squishy",
+      "icon": "🍡",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Merge, Auto Rebirth, Auto Lock Base, Auto Upgrades and Auto Launch",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Farm",
+          "summary": "Auto Merge, Auto Rebirth"
+        },
+        {
+          "type": "added",
+          "title": "Base",
+          "summary": "Auto Lock Base, Auto Buy Upgrades"
+        },
+        {
+          "type": "added",
+          "title": "Launch",
+          "summary": "Auto Launch, Refresh Players"
+        }
+      ]
+    },
+    {
+      "id": "dino-hunters",
+      "name": "Dino Hunters",
+      "icon": "🏹",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Kill Aura, Auto Farm, Auto Capture, Auto Buy, Auto Hatch, Auto Feed, Auto Craft, Missions, Zones and Teleports",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Hunt",
+          "summary": "Kill Aura, Auto Farm, Auto Capture"
+        },
+        {
+          "type": "added",
+          "title": "Shop",
+          "summary": "Auto Buy Guns, Auto Buy Food, Auto Buy Capsules, Auto Buy Zones"
+        },
+        {
+          "type": "added",
+          "title": "Pets",
+          "summary": "Auto Hatch Eggs, Auto Feed Pets, Auto Equip Best Pets, Auto Craft Pets, Auto Claim Missions"
+        },
+        {
+          "type": "added",
+          "title": "Teleport",
+          "summary": "Teleport To Area, Teleport To Nearest Dino"
+        }
+      ]
+    },
+    {
+      "id": "jump-crunchy-asmr-escape",
+      "name": "+1 Jump Crunchy ASMR Escape!",
+      "icon": "🥨",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Jump, Best Trampoline, Auto Win, Auto Rebirth, Auto Steps, Auto Boxes, Aura Luck and Auto Roll Auras",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Farm",
+          "summary": "Auto Best Trampoline, Auto Jump, Auto Win, Auto Rebirth"
+        },
+        {
+          "type": "added",
+          "title": "Shop",
+          "summary": "Auto Buy Steps, Auto Use Best Steps, Auto Buy Boxes, Auto Equip Best Pets"
+        },
+        {
+          "type": "added",
+          "title": "Auras",
+          "summary": "Auto Roll Auras, Auto Buy Aura Luck, Auto Equip Best Aura"
+        }
+      ]
+    },
+    {
+      "id": "climb-and-drop-a-lucky-block",
+      "name": "Climb and Drop a Lucky Block",
+      "icon": "🧗",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Climb, Auto Pickup, Auto Rebirth, Auto Bars, Auto Styles, Auto 2x, Best Brainrots, Collect Money and Upgrade Base",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Farm",
+          "summary": "Auto Pickup, Auto Climb"
+        },
+        {
+          "type": "added",
+          "title": "Teleport",
+          "summary": "Teleport"
+        },
+        {
+          "type": "added",
+          "title": "Shop",
+          "summary": "Auto Rebirth, Auto Buy Bars, Auto Buy Styles, Auto Hold Pull Up Bar, Auto 2x"
+        },
+        {
+          "type": "added",
+          "title": "Base",
+          "summary": "Auto Place Best, Auto Collect Money, Auto Upgrade Base"
+        }
+      ]
+    },
+    {
+      "id": "clean-your-keycaps",
+      "name": "Clean Your Keycaps",
+      "icon": "🧽",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Wash, Auto Place, Auto Roll Soap, Auto Dunk, Auto Collect, Auto Workers, Auto Rebirth, Upgrades and Sponges",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Keycaps",
+          "summary": "Auto Wash Keycaps, Auto Place Keycaps, Auto Collect Money"
+        },
+        {
+          "type": "added",
+          "title": "Soap",
+          "summary": "Auto Roll Soap, Auto Dunk Sponge"
+        },
+        {
+          "type": "added",
+          "title": "Shop",
+          "summary": "Auto Buy Upgrades, Auto Hire Workers, Auto Buy Sponges, Auto Rebirth"
+        }
+      ]
+    },
+    {
+      "id": "backflip-keyboard-escape",
+      "name": "+1 Backflip Keyboard Escape",
+      "icon": "🤸",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Win, Auto Treadmill, Auto Rebirth, Auto Shoes, Auto Trails, Auto Auras, Item Shop and Merge Items",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Farm",
+          "summary": "Auto Win, Auto Treadmill, Auto Rebirth"
+        },
+        {
+          "type": "added",
+          "title": "Shop",
+          "summary": "Auto Buy Shoes, Auto Buy Trails, Auto Buy Auras"
+        },
+        {
+          "type": "added",
+          "title": "Items",
+          "summary": "Auto Buy Items, Auto Equip Best Items, Auto Merge Items"
+        }
+      ]
+    },
+    {
+      "id": "climb-waterslide-and-slide",
+      "name": "Climb Waterslide and Slide",
+      "icon": "🌊",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Slide, Auto Rafts, Auto Trails, Auto Dances, Auto Eggs, Best Pets, Auto Spin and Unlock Worlds",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Farm",
+          "summary": "Auto Slide, Auto Spin"
+        },
+        {
+          "type": "added",
+          "title": "Shop",
+          "summary": "Auto Buy Rafts, Auto Buy Trails, Auto Buy Dances"
+        },
+        {
+          "type": "added",
+          "title": "Eggs and Pets",
+          "summary": "Auto Buy Eggs, Auto Equip Best Pets"
+        },
+        {
+          "type": "added",
+          "title": "Worlds",
+          "summary": "Auto Unlock Worlds, Teleport To World"
+        }
+      ]
+    },
+    {
+      "id": "brainrot-card-battles",
+      "name": "Brainrot Card Battles",
+      "icon": "🃏",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Roll, Best Deck, Auto Battle, Towers, Auto Stats, Challenges, Item Shop, Crafting and Roll Packs",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Roll",
+          "summary": "Auto Roll, Auto Use Roll Packs"
+        },
+        {
+          "type": "added",
+          "title": "Battle",
+          "summary": "Auto Best Deck, Auto Battle, Fast Battles"
+        },
+        {
+          "type": "added",
+          "title": "Towers",
+          "summary": "Auto Tower"
+        },
+        {
+          "type": "added",
+          "title": "Progress",
+          "summary": "Auto Spend Stat Points, Auto Claim Challenges, Auto Buy Items, Auto Craft Cards"
+        }
+      ]
+    },
+    {
+      "id": "kitten-keyboard-escape",
+      "name": "+1 Kitten Keyboard Escape",
+      "icon": "🐱",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Win, Auto Treadmill, Auto Rebirth, Auto Shoes, Auto Trails, Auto Auras, Item Shop and Worlds",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Farm",
+          "summary": "Auto Win, Auto Treadmill, Auto Rebirth"
+        },
+        {
+          "type": "added",
+          "title": "Shop",
+          "summary": "Auto Buy Shoes, Auto Buy Trails, Auto Buy Auras"
+        },
+        {
+          "type": "added",
+          "title": "Items",
+          "summary": "Auto Buy Items, Auto Equip Best Items, Auto Merge Items"
+        },
+        {
+          "type": "added",
+          "title": "Worlds",
+          "summary": "Auto Next World"
+        }
+      ]
+    },
+    {
+      "id": "pet-forest",
+      "name": "Pet Forest",
+      "icon": "🌲",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Shake Trees, Tree and Rarity Filters, Event Trees, Place Best Pets, Collect Money, Release Weak Pets and Auto Crates",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Trees",
+          "summary": "Auto Shake Trees, Auto Shake Event Trees"
+        },
+        {
+          "type": "added",
+          "title": "Base",
+          "summary": "Auto Collect Money, Auto Place Best Pets, Auto Release Pets, Auto Open Crates"
+        }
+      ]
+    },
+    {
+      "id": "automate-a-restaurant",
+      "name": "Automate a Restaurant",
+      "icon": "🍽️",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Work, Auto Roll Seeds, Auto Buy Seeds, Auto Plant, Expand Farm, Upgrade Crops and Player Upgrades",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Kitchen",
+          "summary": "Auto Work"
+        },
+        {
+          "type": "added",
+          "title": "Seeds",
+          "summary": "Auto Roll Seeds, Auto Buy Rolled Seeds, Auto Plant Seeds"
+        },
+        {
+          "type": "added",
+          "title": "Farm Upgrades",
+          "summary": "Auto Buy Farm Land, Auto Upgrade Land, Auto Upgrade Crops"
+        },
+        {
+          "type": "added",
+          "title": "Upgrades",
+          "summary": "Auto Buy Upgrades"
+        }
+      ]
+    },
+    {
+      "id": "pickaxe-swing-escape",
+      "name": "+1 Pickaxe Swing Escape",
+      "icon": "⛏️",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Hit Dummies, Auto Win, Auto Rebirth, Auto Pickaxes, Auto Trails and Auto Spin Auras",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Farm",
+          "summary": "Auto Hit Dummies, Auto Win, Auto Rebirth"
+        },
+        {
+          "type": "added",
+          "title": "Shop",
+          "summary": "Auto Buy Pickaxes, Auto Buy Trails"
+        },
+        {
+          "type": "added",
+          "title": "Auras",
+          "summary": "Auto Spin Auras"
+        }
+      ]
+    },
+    {
+      "id": "hit-a-golf-ball",
+      "name": "Hit a Golf Ball",
+      "icon": "⛳",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Hit, Auto Buy Clubs, Auto Buy Balls, Equip Best, Auto Rebirth and Auto Ascend",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Farm",
+          "summary": "Auto Hit, Auto Rebirth, Auto Ascend"
+        },
+        {
+          "type": "added",
+          "title": "Shop",
+          "summary": "Auto Buy Clubs, Auto Equip Best Club, Auto Buy Balls, Auto Equip Best Ball"
+        }
+      ]
+    },
+    {
+      "id": "zone-defense-rng",
+      "name": "Zone Defense RNG",
+      "icon": "🛡️",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Kill Aura, No Reload, Rapid Fire, Auto Roll, Auto Equip Best, Auto Upgrades and Zombie ESP",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Combat",
+          "summary": "Kill Aura, No Reload, Rapid Fire"
+        },
+        {
+          "type": "added",
+          "title": "Weapons",
+          "summary": "Auto Roll Weapons, Auto Equip Best, Auto Upgrade Luck, Auto Upgrade Damage"
+        },
+        {
+          "type": "added",
+          "title": "ESP",
+          "summary": "Zombie ESP"
+        }
+      ]
+    },
+    {
+      "id": "my-pet-farm",
+      "name": "My Pet Farm",
+      "icon": "🐾",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Roll, Auto Buy by Rarity, Auto Plant, Auto Harvest, Auto Feed, Shake Trees, Pet Money, Shops and Unlock Land",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Roll",
+          "summary": "Auto Roll, Buy Rolled Pets, Auto Upgrade Roll Luck, Auto Upgrade Drop Area, Auto Rebirth"
+        },
+        {
+          "type": "added",
+          "title": "Farm",
+          "summary": "Auto Plant, Auto Harvest, Auto Feed Pets, Auto Shake Trees, Auto Collect Pet Money"
+        },
+        {
+          "type": "added",
+          "title": "Shop",
+          "summary": "Auto Buy Gear, Auto Buy Decor, Auto Unlock Land"
+        }
+      ]
+    },
+    {
+      "id": "anime-girl-paint-by-numbers",
+      "name": "Anime Girl Paint by Numbers",
+      "icon": "🖌️",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Paint, Smart Colour Change, Batch and Speed and Auto Place Best Pictures",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Paint",
+          "summary": "Auto Paint, Smart Colour Change"
+        },
+        {
+          "type": "added",
+          "title": "Plot",
+          "summary": "Auto Place Best Pictures, Place Best Now"
+        }
+      ]
+    },
+    {
+      "id": "drain-water-per-click",
+      "name": "+1 Drain Water Per Click",
+      "icon": "💧",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Drain, Auto Catch Fish, Auto Sell, Auto Train, Auto Rebirth, Auto Pumps, Auto Auras, Auto Eggs and Collect Cash",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Drain",
+          "summary": "Auto Drain, Catch Fish, Auto Click, Auto Train, Auto Rebirth"
+        },
+        {
+          "type": "added",
+          "title": "Fish",
+          "summary": "Auto Sell Fish, Sell All Fish, Auto Show Best Fish, Auto Collect Cash"
+        },
+        {
+          "type": "added",
+          "title": "Shop",
+          "summary": "Auto Buy Pumps, Auto Buy Auras, Auto Buy Upgrades"
+        },
+        {
+          "type": "added",
+          "title": "Eggs",
+          "summary": "Auto Open Eggs, Auto Equip Best Pets"
+        }
+      ]
+    },
+    {
+      "id": "save-your-cat",
+      "name": "Save Your Cat",
+      "icon": "🐈",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Win, VIP Wins, Auto Build, Auto Rebirth, Mother Tree, Golden Recruits, Free Reward and Max Speed",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Farm",
+          "summary": "Auto Win, Auto VIP Win, Auto Max Speed"
+        },
+        {
+          "type": "added",
+          "title": "Tycoon",
+          "summary": "Auto Build, Auto Golden Recruits"
+        },
+        {
+          "type": "added",
+          "title": "Progress",
+          "summary": "Auto Rebirth, Auto Mother Tree Rebirth, Auto Claim Free Reward"
+        }
+      ]
+    },
+    {
+      "id": "superhero-evolution",
+      "name": "+1 Superhero Evolution",
+      "icon": "🦸",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Win Stages, Auto Click, Auto Train, Auto Rebirth, Auto Buy Heroes and Auto Hatch",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Farm",
+          "summary": "Auto Click, Auto Train, Auto Win Stages, Auto Rebirth"
+        },
+        {
+          "type": "added",
+          "title": "Heroes",
+          "summary": "Auto Buy Heroes"
+        },
+        {
+          "type": "added",
+          "title": "Eggs",
+          "summary": "Auto Hatch"
+        }
+      ]
+    },
+    {
+      "id": "swing-for-eggs",
+      "name": "Swing For Eggs",
+      "icon": "🥚",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Collect Eggs, Zones and Rarities, Auto Place, Auto Hatch, Best Pets, Auto Sell, Suits, Treadmill, Plot and Index Rewards",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Eggs",
+          "summary": "Auto Collect Eggs, Auto Place Eggs, Auto Hatch, Auto Equip Best Pets"
+        },
+        {
+          "type": "added",
+          "title": "Sell",
+          "summary": "Auto Sell Bag"
+        },
+        {
+          "type": "added",
+          "title": "Upgrades",
+          "summary": "Auto Buy Suits, Auto Upgrade Treadmill, Auto Upgrade Plot, Auto Claim Index"
+        }
+      ]
+    },
+    {
+      "id": "web-swing-escape",
+      "name": "+1 Web Swing Escape",
+      "icon": "🕸️",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Win, Auto Train, Auto Rebirth, Auto Trails, Auto Suits, Claim Quests, Claim Playtime and Worlds",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Farm",
+          "summary": "Auto Win, Auto Train, Auto Rebirth"
+        },
+        {
+          "type": "added",
+          "title": "Shop",
+          "summary": "Auto Buy Trails, Auto Buy Suits"
+        },
+        {
+          "type": "added",
+          "title": "Rewards",
+          "summary": "Auto Claim Quests, Auto Claim Playtime"
+        },
+        {
+          "type": "added",
+          "title": "Worlds",
+          "summary": "Go To World 1, Go To World 2"
+        }
+      ]
+    },
+    {
+      "id": "make-hotsauce",
+      "name": "Make Hotsauce",
+      "icon": "🌶️",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Pick, Auto Add Peppers, Auto Brew, Auto Place Sauce, Auto Seeds, Auto Upgrades and Unlock Dirt",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Peppers",
+          "summary": "Auto Pick Peppers, Auto Add Peppers To Brew, Keep Hottest Pepper"
+        },
+        {
+          "type": "added",
+          "title": "Sauce",
+          "summary": "Auto Brew, Auto Place Sauce"
+        },
+        {
+          "type": "added",
+          "title": "Seeds",
+          "summary": "Auto Spin Seeds, Auto Buy Seeds"
+        },
+        {
+          "type": "added",
+          "title": "Upgrades",
+          "summary": "Auto Buy Upgrades, Auto Unlock Dirt"
+        }
+      ]
+    },
+    {
+      "id": "steal-a-lucky-egg",
+      "name": "Steal A Lucky Egg",
+      "icon": "🥚",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Steal, Zones and Rarities, Auto Place, Auto Hatch, Auto Sell, Treadmill, Basement, Rebirth and Index Rewards",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Steal",
+          "summary": "Auto Steal Eggs"
+        },
+        {
+          "type": "added",
+          "title": "Base",
+          "summary": "Auto Place Eggs, Auto Hatch, Auto Sell All, Auto Pick Up Weak Characters"
+        },
+        {
+          "type": "added",
+          "title": "Progress",
+          "summary": "Auto Buy Treadmill, Auto Buy Basement, Auto Rebirth, Auto Claim Index"
+        }
+      ]
+    },
+    {
+      "id": "tap-4-money",
+      "name": "Tap 4 Money",
+      "icon": "💵",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Tap, Auto Upgrades, Auto Prestige Upgrades, Auto Rebirth and Auto Prestige",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Tap",
+          "summary": "Auto Tap"
+        },
+        {
+          "type": "added",
+          "title": "Upgrades",
+          "summary": "Auto Buy Upgrades"
+        },
+        {
+          "type": "added",
+          "title": "Reset",
+          "summary": "Auto Rebirth, Auto Prestige"
+        }
+      ]
+    },
+    {
+      "id": "snatch-a-seed",
+      "name": "Snatch a Seed",
+      "icon": "🌱",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Buy Farmers, Lucky Block Farmers, Auto Plant, Auto Collect, Attack Snatchers, Auto Gears, Auto Eggs, Auto Sell and Auto Rebirth",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Farmers",
+          "summary": "Auto Buy Farmers, Auto Buy Lucky Block Farmers"
+        },
+        {
+          "type": "added",
+          "title": "Crops",
+          "summary": "Auto Take Farmer Seeds, Auto Plant, Auto Collect Fruits"
+        },
+        {
+          "type": "added",
+          "title": "Defend",
+          "summary": "Auto Attack Snatchers"
+        },
+        {
+          "type": "added",
+          "title": "Shop",
+          "summary": "Auto Buy Gears, Auto Buy Pet Eggs, Auto Sell, Auto Rebirth"
+        }
+      ]
+    },
+    {
+      "id": "star-catchers",
+      "name": "Star Catchers",
+      "icon": "⭐",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Roll, Auto Constellations, Auto Sell, Auto Polish, Auto Upgrades, Skill Tree, Blessings, Meteors and Quests and Rewards",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Stars",
+          "summary": "Auto Roll, Auto Hit Meteors, Auto Fill Constellations, Auto Equip Best Stars, Auto Polish Stars, Use Star Wax, Auto Sell Stars"
+        },
+        {
+          "type": "added",
+          "title": "Upgrades",
+          "summary": "Auto Calibration, Auto Upgrade Net, Auto Skill Tree, Auto Buy Blessings, Auto Buy Star Wax"
+        },
+        {
+          "type": "added",
+          "title": "Rewards",
+          "summary": "Auto Claim Quests, Auto Claim Daily And Time Rewards, Auto Claim Mail, Claim Group Reward"
+        }
+      ]
+    },
+    {
+      "id": "clone-evolution",
+      "name": "+1 Clone Evolution",
+      "icon": "👥",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Click, Auto Clear Stages, Auto Wins, Target Practice, Auto Buy Clones, Auto Rebirth, Auto Hatch and Best Pets",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Farm",
+          "summary": "Auto Click, Auto Clear Stages, Auto Wins, Auto Target Practice, Auto Rebirth"
+        },
+        {
+          "type": "added",
+          "title": "Clones",
+          "summary": "Auto Buy Clones"
+        },
+        {
+          "type": "added",
+          "title": "Pets",
+          "summary": "Auto Hatch, Auto Equip Best Pets"
+        }
+      ]
+    },
+    {
+      "id": "muscle-evolution",
+      "name": "+1 Muscle Evolution",
+      "icon": "🏋️",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Click, Auto Fight, Auto Arena, Auto Rebirth, Auto Hatch, Auto Auras, Gloves, Battle Shop, Battle Upgrades and Claim Rewards",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Farm",
+          "summary": "Auto Click, Auto Fight, Auto Arena, Auto Rebirth"
+        },
+        {
+          "type": "added",
+          "title": "Eggs",
+          "summary": "Auto Hatch, Auto Equip Best Items"
+        },
+        {
+          "type": "added",
+          "title": "Shop",
+          "summary": "Auto Buy Boxing Gloves, Auto Buy Battle Shop Items, Auto Buy Battle Upgrades, Auto Buy Auras"
+        },
+        {
+          "type": "added",
+          "title": "Rewards",
+          "summary": "Auto Claim Daily, Auto Claim Playtime"
+        }
+      ]
+    },
+    {
+      "id": "aura-for-brainrots",
+      "name": "Aura For Brainrots",
+      "icon": "🔮",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Collect, Rarity and Mutation Filters, Auto Place, Auto Replace, Auto Money, Auto Auras, Auto Upgrades and Auto Rebirth",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Collect",
+          "summary": "Auto Collect Brainrots"
+        },
+        {
+          "type": "added",
+          "title": "Base",
+          "summary": "Auto Collect Money, Auto Place, Auto Replace Weaker"
+        },
+        {
+          "type": "added",
+          "title": "Upgrades",
+          "summary": "Auto Upgrade Aura, Auto Upgrade Speed, Auto Upgrade Base, Auto Buy Best Aura, Auto Rebirth"
+        }
+      ]
+    },
+    {
+      "id": "power-jujutsu-kaisen-evolution",
+      "name": "+1 Power Jujutsu Kaisen Evolution",
+      "icon": "👊",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Win, Auto Click, Auto Train, Auto Rebirth, Auto Upgrades, Auto Titles, Auto Auras and Auto Morphs",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Farm",
+          "summary": "Auto Win, Auto Click, Auto Train, Auto Rebirth"
+        },
+        {
+          "type": "added",
+          "title": "Shop",
+          "summary": "Auto Buy Upgrades, Auto Roll Title, Auto Equip Best Title, Auto Buy Auras, Auto Buy Morphs"
+        }
+      ]
+    },
+    {
+      "id": "shrink-per-step",
+      "name": "+1 Shrink per Step",
+      "icon": "🐜",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Win, Auto Train, Auto Rebirth, Auto Trails, Auto Foods, Auto Hatch and Best Pets",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Farm",
+          "summary": "Auto Win, Auto Train, Auto Rebirth"
+        },
+        {
+          "type": "added",
+          "title": "Shop",
+          "summary": "Auto Buy Trails, Auto Buy Foods"
+        },
+        {
+          "type": "added",
+          "title": "Pets",
+          "summary": "Auto Hatch, Auto Equip Best Pets"
+        }
+      ]
+    },
+    {
+      "id": "blow-up-lucky-blocks-for-cars",
+      "name": "Blow up Lucky Blocks For Cars",
+      "icon": "🧨",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Buy Lucky Blocks, Auto Place, Auto Launchers, Auto Money, Auto Floors, Auto Rebirth, Auto Sell Cars and Clear Plot",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Lucky Blocks",
+          "summary": "Auto Buy Lucky Blocks, Auto Place Lucky Blocks"
+        },
+        {
+          "type": "added",
+          "title": "Launchers",
+          "summary": "Auto Buy Launchers, Auto Equip Best Launcher"
+        },
+        {
+          "type": "added",
+          "title": "Money",
+          "summary": "Auto Collect Money, Auto Buy Floor, Auto Rebirth, Auto Sell Cars, Remove All Placed Cars"
+        }
+      ]
+    },
+    {
+      "id": "snowcone-stand",
+      "name": "Snowcone Stand",
+      "icon": "🍧",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Blend, Perfect Cones, Auto Place Cones, Auto Buy Flavors, Auto Buy Plants, Auto Harvest, Auto Land and Auto Quests",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Blend",
+          "summary": "Auto Blend, Auto Place Cones, One Cone Per Table"
+        },
+        {
+          "type": "added",
+          "title": "Shop",
+          "summary": "Auto Buy Flavors, Auto Buy Plants"
+        },
+        {
+          "type": "added",
+          "title": "Plot",
+          "summary": "Auto Harvest Plants, Only Harvest Ripe, Auto Buy Land, Auto Claim Quests"
+        }
+      ]
+    },
+    {
+      "id": "collect-1-million-items",
+      "name": "Collect 1 Million Items",
+      "icon": "📦",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Collect Items, Auto Buy Upgrades, Auto Claim Index, Auto Rebirth, Auto Pushers and Auto Trails",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Farm",
+          "summary": "Auto Collect Items, Auto Claim Index, Auto Rebirth"
+        },
+        {
+          "type": "added",
+          "title": "Shop",
+          "summary": "Auto Buy Upgrades, Auto Use Best Pusher, Auto Buy Trails"
+        }
+      ]
+    },
+    {
+      "id": "roll-an-army",
+      "name": "Roll An Army!",
+      "icon": "🎖️",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Roll, Auto Buy Units, Auto Place, Auto Replace, Auto Slots, Auto Money, Auto Sell, Auto Upgrades, Gem Shop and Auto Rebirth",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Roll",
+          "summary": "Auto Roll, Auto Buy Units"
+        },
+        {
+          "type": "added",
+          "title": "Plot",
+          "summary": "Auto Place Units, Auto Replace With Better, Auto Buy Slots, Auto Collect Money"
+        },
+        {
+          "type": "added",
+          "title": "Sell",
+          "summary": "Auto Sell Weak Units"
+        },
+        {
+          "type": "added",
+          "title": "Upgrades",
+          "summary": "Auto Buy Upgrades, Auto Gem Shop, Auto Rebirth"
+        }
+      ]
+    },
+    {
+      "id": "speedster-escape",
+      "name": "+1 Speedster Escape",
+      "icon": "⚡",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "Auto Win, Auto Train, Auto Rebirth, Auto Auras, Auto Trails, Auto Evolve and Flight Ability",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Farm",
+          "summary": "Auto Win, Auto Rebirth, Auto Train Speed"
+        },
+        {
+          "type": "added",
+          "title": "Shop",
+          "summary": "Auto Buy Auras, Auto Buy Trails, Auto Evolve, Auto Buy Flight"
         }
       ]
     }

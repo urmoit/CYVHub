@@ -2,11 +2,810 @@
   "_help": "Supported games for the Discord bot script post. Upload next to changelog.json on GitHub. status: online, maintenance or patched. Newest first. Optional: \"new\": true or false, \"hidden\": true.",
   "games": [
     {
+      "id": "mini-war",
+      "name": "Mini War",
+      "icon": "🪖",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "my-anime-mine",
+      "name": "My Anime Mine",
+      "icon": "⛏️",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "runaways",
+      "name": "RUNAWAYS",
+      "icon": "🏃",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "dragon-adventures",
+      "name": "Dragon Adventures",
+      "icon": "🐉",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "chicken-farm",
+      "name": "Chicken Farm",
+      "icon": "🐔",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "50-player-bingo",
+      "name": "50 Player BINGO!",
+      "icon": "🎱",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "speed-monkey-escape",
+      "name": "+1 Speed Monkey Escape",
+      "icon": "🐒",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "merge-a-nuke",
+      "name": "Merge a Nuke!",
+      "icon": "☢️",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "survive-zombie-arena",
+      "name": "Survive Zombie Arena",
+      "icon": "🧟",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "something-evil-will-happen",
+      "name": "something evil will happen",
+      "icon": "👹",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "mansion-tycoon",
+      "name": "Mansion Tycoon",
+      "icon": "🏰",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "cowboy-duels",
+      "name": "Cowboy DUELS",
+      "icon": "🤠",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "cliff-mansion-tycoon",
+      "name": "Cliff Mansion Tycoon",
+      "icon": "🏔️",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "catch-a-monster",
+      "name": "Catch a Monster",
+      "icon": "👾",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "dont-steal-the-bobo",
+      "name": "Don't Steal the Bobo",
+      "icon": "🧸",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "wings-for-brainrots",
+      "name": "+1 Wings for Brainrots",
+      "icon": "🪽",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "aura-per-click",
+      "name": "+1 Aura Per Click",
+      "icon": "✨",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "speed-evolve",
+      "name": "+1 Speed Evolve",
+      "icon": "💨",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "dmg-per-revive",
+      "name": "+1 DMG Per Revive",
+      "icon": "💥",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "build-a-zoo",
+      "name": "Build a Zoo",
+      "icon": "🦁",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "re-heads-please",
+      "name": "RE:Heads, Please!",
+      "icon": "🗿",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "tropical-resort-tycoon-2",
+      "name": "Tropical Resort Tycoon 2",
+      "icon": "🏝️",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "build-a-cart",
+      "name": "Build A Cart",
+      "icon": "🛒",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "build-a-solar-farm",
+      "name": "Build A Solar Farm",
+      "icon": "☀️",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "drill-blocks-for-brainrots",
+      "name": "Drill Blocks for Brainrots",
+      "icon": "🔩",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "build-a-pet-factory",
+      "name": "Build A Pet Factory",
+      "icon": "🏭",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "tongue-escape",
+      "name": "+1 Tongue Escape",
+      "icon": "👅",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "case-paradise",
+      "name": "Case Paradise",
+      "icon": "💼",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "penthouse-tycoon",
+      "name": "Penthouse Tycoon",
+      "icon": "🌆",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "fat-per-click",
+      "name": "+1 Fat Per Click",
+      "icon": "🍔",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "oil-empire",
+      "name": "Oil Empire",
+      "icon": "🛢️",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "pickaxe-tycoon",
+      "name": "Pickaxe Tycoon",
+      "icon": "⛏️",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "power-per-click",
+      "name": "+1 Power Per Click",
+      "icon": "💪",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "heroes-rng",
+      "name": "Heroes RNG",
+      "icon": "🦸",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "merge-and-dig-simulator",
+      "name": "Merge & Dig Simulator!",
+      "icon": "🕳️",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "collect-the-alphabet",
+      "name": "Collect The Alphabet",
+      "icon": "🔤",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "break-walls-for-brainrots",
+      "name": "Break Walls for Brainrots!",
+      "icon": "🧱",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "merge-a-spinner",
+      "name": "Merge a Spinner!",
+      "icon": "🌀",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "cut-grass-adventure",
+      "name": "+1 Cut Grass Adventure",
+      "icon": "🌿",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "build-base-to-survive-verity",
+      "name": "Build Base to Survive VERITY",
+      "icon": "🛖",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "cake-mountain",
+      "name": "Cake Mountain",
+      "icon": "🎂",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "bid-for-soccer-cards",
+      "name": "Bid For Soccer Cards!",
+      "icon": "⚽",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "kick-ball-to-space",
+      "name": "Kick Ball to Space",
+      "icon": "🚀",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "my-flower-shop",
+      "name": "My Flower Shop",
+      "icon": "💐",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "long-arm-toy-escape",
+      "name": "+1 Long Arm Toy Escape!",
+      "icon": "🦾",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "my-moo-farm",
+      "name": "My Moo Farm",
+      "icon": "🐄",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "become-a-billionaire",
+      "name": "Become a Billionaire",
+      "icon": "💰",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "defend-your-plushie",
+      "name": "Defend Your Plushie! TD",
+      "icon": "🧸",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "speed-ninja-keyboard-escape",
+      "name": "+1 Speed Ninja Keyboard Escape",
+      "icon": "🥷",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "poor-to-rich",
+      "name": "+1 Poor To Rich",
+      "icon": "🤑",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "slap-to-survive",
+      "name": "Slap to Survive",
+      "icon": "🖐️",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "dino-evolution",
+      "name": "+1 Dino Evolution",
+      "icon": "🦕",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "break-tape-for-brainrots",
+      "name": "Break Tape For Brainrots",
+      "icon": "📼",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "cars-vs-tape",
+      "name": "Cars VS Tape",
+      "icon": "🚗",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "roll-for-chiikawa",
+      "name": "Roll for Chiikawa !",
+      "icon": "🎲",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "cook-and-sell",
+      "name": "Cook & Sell!",
+      "icon": "🍳",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "merge-a-dino",
+      "name": "Merge a Dino",
+      "icon": "🦖",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "tall-to-escape",
+      "name": "+1 Tall to Escape",
+      "icon": "📏",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "parkour-pandemic",
+      "name": "Parkour Pandemic",
+      "icon": "🤸",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "missiles-vs-cities",
+      "name": "Missiles vs Cities",
+      "icon": "🚀",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "my-dino-park",
+      "name": "My Dino Park!",
+      "icon": "🦖",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "get-fat-to-break-tape",
+      "name": "Get Fat to Break Tape",
+      "icon": "🍩",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "make-a-drill-farm",
+      "name": "Make a Drill Farm",
+      "icon": "🛠️",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "stream-a-cheese-pull",
+      "name": "Stream A Cheese Pull!",
+      "icon": "🧀",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "merge-a-squishy",
+      "name": "Merge a Squishy",
+      "icon": "🍡",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "dino-hunters",
+      "name": "Dino Hunters",
+      "icon": "🏹",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "jump-crunchy-asmr-escape",
+      "name": "+1 Jump Crunchy ASMR Escape!",
+      "icon": "🥨",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "climb-and-drop-a-lucky-block",
+      "name": "Climb and Drop a Lucky Block",
+      "icon": "🧗",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "clean-your-keycaps",
+      "name": "Clean Your Keycaps",
+      "icon": "🧽",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "backflip-keyboard-escape",
+      "name": "+1 Backflip Keyboard Escape",
+      "icon": "🤸",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "climb-waterslide-and-slide",
+      "name": "Climb Waterslide and Slide",
+      "icon": "🌊",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "brainrot-card-battles",
+      "name": "Brainrot Card Battles",
+      "icon": "🃏",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "kitten-keyboard-escape",
+      "name": "+1 Kitten Keyboard Escape",
+      "icon": "🐱",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "pet-forest",
+      "name": "Pet Forest",
+      "icon": "🌲",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "automate-a-restaurant",
+      "name": "Automate a Restaurant",
+      "icon": "🍽️",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "pickaxe-swing-escape",
+      "name": "+1 Pickaxe Swing Escape",
+      "icon": "⛏️",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "hit-a-golf-ball",
+      "name": "Hit a Golf Ball",
+      "icon": "⛳",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "zone-defense-rng",
+      "name": "Zone Defense RNG",
+      "icon": "🛡️",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "my-pet-farm",
+      "name": "My Pet Farm",
+      "icon": "🐾",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "anime-girl-paint-by-numbers",
+      "name": "Anime Girl Paint by Numbers",
+      "icon": "🖌️",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "drain-water-per-click",
+      "name": "+1 Drain Water Per Click",
+      "icon": "💧",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "save-your-cat",
+      "name": "Save Your Cat",
+      "icon": "🐈",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "superhero-evolution",
+      "name": "+1 Superhero Evolution",
+      "icon": "🦸",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "swing-for-eggs",
+      "name": "Swing For Eggs",
+      "icon": "🥚",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "web-swing-escape",
+      "name": "+1 Web Swing Escape",
+      "icon": "🕸️",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "make-hotsauce",
+      "name": "Make Hotsauce",
+      "icon": "🌶️",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "steal-a-lucky-egg",
+      "name": "Steal A Lucky Egg",
+      "icon": "🥚",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "tap-4-money",
+      "name": "Tap 4 Money",
+      "icon": "💵",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "snatch-a-seed",
+      "name": "Snatch a Seed",
+      "icon": "🌱",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "star-catchers",
+      "name": "Star Catchers",
+      "icon": "⭐",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "clone-evolution",
+      "name": "+1 Clone Evolution",
+      "icon": "👥",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "muscle-evolution",
+      "name": "+1 Muscle Evolution",
+      "icon": "🏋️",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "aura-for-brainrots",
+      "name": "Aura For Brainrots",
+      "icon": "🔮",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "power-jujutsu-kaisen-evolution",
+      "name": "+1 Power Jujutsu Kaisen Evolution",
+      "icon": "👊",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "shrink-per-step",
+      "name": "+1 Shrink per Step",
+      "icon": "🐜",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "blow-up-lucky-blocks-for-cars",
+      "name": "Blow up Lucky Blocks For Cars",
+      "icon": "🧨",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "snowcone-stand",
+      "name": "Snowcone Stand",
+      "icon": "🍧",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "collect-1-million-items",
+      "name": "Collect 1 Million Items",
+      "icon": "📦",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "roll-an-army",
+      "name": "Roll An Army!",
+      "icon": "🎖️",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "speedster-escape",
+      "name": "+1 Speedster Escape",
+      "icon": "⚡",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-22"
+    },
+    {
       "id": "da-hood",
       "name": "Da Hood",
       "icon": "🏙️",
       "status": "online",
-      "new": true,
       "added": "2026-12-21"
     },
     {
@@ -14,7 +813,6 @@
       "name": "Arsenal",
       "icon": "🔫",
       "status": "online",
-      "new": true,
       "added": "2026-12-21"
     },
     {
@@ -22,7 +820,6 @@
       "name": "Paint and Hide!",
       "icon": "🎨",
       "status": "online",
-      "new": true,
       "added": "2026-12-21"
     },
     {
