@@ -2,82 +2,209 @@
   "name": "CYVHUB",
   "product": "CYVHUB Loader",
   "layout": 2,
-  "version": "1.3.5",
+  "version": "1.3.6",
   "date": "2026-12-21",
-  "headline": "New game: Big Haul Tycoon",
-  "description": "Big Haul Tycoon v1.0.0 is here: auto haul crates onto your trucks, buy upgrades and vehicles, open towns, build the rail siding and open your next franchise, with a Stats tab and Discord webhook.",
-  "color": "#F59E0B",
+  "headline": "New games: Paint and Hide!, Arsenal and Da Hood, and Murder Mystery 2 remade",
+  "description": "Three new game scripts and a remake. Paint and Hide! auto paints you to match what you hide against. Arsenal has aimbot, silent aim, ESP, hitboxes and gun mods. Da Hood has silent aim, auto stomp, cash aura and farms. Murder Mystery 2 is remade with gun grabbing, coin farm and knife throws.",
+  "color": "#EC4899",
   "scriptLink": "https://discord.com/channels/1360986140978446356/1361044944592048459",
   "premiumLink": "https://cyvhubweb-2.vercel.app/premium",
   "websiteLink": "https://cyvhubweb-2.vercel.app/",
   "footer": "Thanks for using CYVHUB",
   "loader": {
     "name": "CYVHUB Loader",
-    "version": "1.3.5",
+    "version": "1.3.6",
     "changes": [
       {
         "type": "added",
-        "title": "Big Haul Tycoon",
-        "summary": "The loader detects Big Haul Tycoon and loads its script."
+        "title": "Paint and Hide!",
+        "summary": "The loader detects Paint and Hide! and loads its script."
+      },
+      {
+        "type": "added",
+        "title": "Arsenal",
+        "summary": "The loader detects Arsenal and loads its script."
+      },
+      {
+        "type": "added",
+        "title": "Da Hood",
+        "summary": "The loader detects Da Hood and loads its script."
       }
     ]
   },
   "games": [
     {
-      "id": "big-haul-tycoon",
-      "name": "Big Haul Tycoon",
-      "icon": "🚚",
+      "id": "paint-and-hide",
+      "name": "Paint and Hide!",
+      "icon": "🎨",
       "version": "1.0.0",
       "status": "new",
       "expanded": true,
-      "summary": "New game script: auto haul, upgrades, vehicles, towns, rail and franchise.",
+      "summary": "New game script: Pixel Scan auto paint, next seeker prediction, player ESP, fling any player and round status.",
       "changes": [
         {
           "type": "added",
-          "title": "Auto Haul Crates",
-          "summary": "Picks up crates from your yard pile (or the warehouse when it is empty), loads the truck at the bay and sends it out when it is full.",
-          "details": "Auto Send Full Trucks also sends trucks your loaders filled, without moving you."
+          "title": "Auto Paint",
+          "summary": "Pixel Scan paints each body part like what is right behind it from your view, with a grid of rays per part. Uses the game's own paint so everyone sees it.",
+          "details": "Whole Body style matches the floor or the nearest wall instead. Repaint when the surface changes, every 5 or 10 seconds, or once per round. Paint Now paints you right away."
         },
         {
           "type": "added",
-          "title": "Upgrades and Vehicles",
-          "summary": "Buys the cheapest upgrade you can pay for and fills empty yard slots with the best vehicle you can afford."
+          "title": "Player ESP",
+          "summary": "Shows every player through walls with highlight, box, tracers, name, role and distance. Seekers are red, hiders are green.",
+          "details": "Wall check shows who is behind a wall, the closest hider turns yellow, F2 turns it on or off. Show all, hiders only or seekers only."
         },
         {
           "type": "added",
-          "title": "Towns",
-          "summary": "Opens the next town as soon as you can pay for it and sends your trucks to the best paying town."
+          "title": "Fling",
+          "summary": "Free fling for any player: pick them from a list, or fling the nearest seeker.",
+          "details": "Uses CYVHUB's own fling. The Fling Power slider in the Player tab sets how hard."
         },
         {
           "type": "added",
-          "title": "Rail and Franchise",
-          "summary": "Builds the rail siding, spends Freight Parts on train upgrades and opens your next franchise when the goal is met.",
-          "details": "Auto Franchise is off by default: it resets your depot for a bigger pay bonus."
+          "title": "Next Seeker",
+          "summary": "Tells you who the next seeker is as soon as the bottle starts spinning, about 4 seconds before the game says it.",
+          "details": "Before the spin it shows your chance and who bought Next Seeker."
         },
         {
           "type": "added",
-          "title": "Rewards",
-          "summary": "Opens mystery crates in your yard and uses free Mega Wheel spins. Never spends Robux."
+          "title": "Seeker Nearby Alert",
+          "summary": "Shows a message when a seeker comes close while you hide."
         },
         {
           "type": "added",
-          "title": "Stats Tab",
-          "summary": "Cash, income, franchise goal, yard pile, warehouse, truck at the bay, fleet, upgrades, towns, rail and session rates."
+          "title": "Round Status",
+          "summary": "Phase, time left, hiders left, mode, your role and your wins. Anti-AFK is on by default."
         },
         {
           "type": "added",
-          "title": "Discord Webhook",
-          "summary": "Progress updates every 5-60 minutes, plus posts when you open a franchise or a town. Use the default or paste your own URLs."
+          "title": "Premium: Seeker View and Smart Paint",
+          "summary": "Pixel Scan from the nearest seeker's view, and Smart Paint: legs match the floor, the rest matches the wall."
+        }
+      ]
+    },
+    {
+      "id": "arsenal",
+      "name": "Arsenal",
+      "icon": "🔫",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "New game script: aimbot, silent aim, triggerbot, ESP, hitbox expander and gun mods.",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Aim",
+          "summary": "Aimbot (hold right mouse or always on, head or body, field of view circle, visible only) and a triggerbot that clicks for you."
         },
         {
           "type": "added",
-          "title": "Premium: Smart Fleet",
-          "summary": "When your yard is full, trades your cheapest vehicle for one over 3x better and keeps every truck on your best paying town."
+          "title": "Silent Aim",
+          "summary": "Your shots go to the enemy nearest your cursor inside the circle, without moving your view.",
+          "details": "Needs an executor with hookfunction and getgc."
+        },
+        {
+          "type": "added",
+          "title": "ESP and Hitboxes",
+          "summary": "Enemy ESP with outline, name, health, distance and gun (teammates too if you want), and a hitbox expander."
+        },
+        {
+          "type": "added",
+          "title": "Gun Mods",
+          "summary": "No recoil, no spread, rapid fire, always automatic and infinite ammo."
+        },
+        {
+          "type": "added",
+          "title": "View and Movement",
+          "summary": "Field of view, walk speed, jump power, infinite jump and anti-AFK."
+        },
+        {
+          "type": "added",
+          "title": "Premium: webhook layouts and pings",
+          "summary": "Compact, Dashboard and Report webhook layouts and Discord user or role pings. Free keeps Classic."
+        }
+      ]
+    },
+    {
+      "id": "da-hood",
+      "name": "Da Hood",
+      "icon": "🏙️",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": false,
+      "summary": "New game script: silent aim, aimbot, ESP, auto stomp, cash aura and farms.",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Aim",
+          "summary": "Silent aim and aimbot with a field of view circle. Skips your crew and knocked players."
+        },
+        {
+          "type": "added",
+          "title": "ESP",
+          "summary": "Player ESP (name, health, armor, distance, gun) and Money ESP for dropped cash."
+        },
+        {
+          "type": "added",
+          "title": "Combat",
+          "summary": "Auto stomp, auto block, anti stomp, anti slow and anti void."
+        },
+        {
+          "type": "added",
+          "title": "Shop and Cash",
+          "summary": "Buy any shop item from the menu, auto armor and a cash aura."
+        },
+        {
+          "type": "added",
+          "title": "Farms and Teleports",
+          "summary": "Lettuce, weights, boxing and stomp farms, and 17 teleports."
         },
         {
           "type": "added",
           "title": "Premium: Webhook Layouts and Pings",
-          "summary": "Compact, Dashboard and Report layouts, and a ping for your Discord account or a role. Never @everyone."
+          "summary": "Compact, Dashboard and Report layouts and Discord user or role pings. Free keeps Classic."
+        }
+      ]
+    },
+    {
+      "id": "murder-mystery-2",
+      "name": "Murder Mystery 2",
+      "icon": "🔪",
+      "version": "1.0.0",
+      "status": "updated",
+      "expanded": false,
+      "summary": "Remade: role ESP, shoot the murderer, auto grab the gun, coin farm and knife throws.",
+      "changes": [
+        {
+          "type": "changed",
+          "title": "Remade on the new menu",
+          "summary": "The whole script is rebuilt on the current CYVHUB menu."
+        },
+        {
+          "type": "added",
+          "title": "ESP",
+          "summary": "Role ESP (murderer red, sheriff blue, others green) and Dropped Gun ESP."
+        },
+        {
+          "type": "added",
+          "title": "Sheriff",
+          "summary": "Auto shoot the murderer when they are on your screen, and auto grab the dropped gun."
+        },
+        {
+          "type": "added",
+          "title": "Murderer",
+          "summary": "Kill Everyone throws your knife at each player, one after another."
+        },
+        {
+          "type": "added",
+          "title": "Coin Farm",
+          "summary": "Flies to the nearest coin during a round and picks it up."
+        },
+        {
+          "type": "added",
+          "title": "Movement and webhook",
+          "summary": "Walk speed, jump power, infinite jump, anti-AFK and a Discord webhook.",
+          "details": "Premium adds Compact, Dashboard and Report layouts and Discord user or role pings."
         }
       ]
     }

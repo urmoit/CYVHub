@@ -2,6 +2,30 @@
   "_help": "Supported games for the Discord bot script post. Upload next to changelog.json on GitHub. status: online, maintenance or patched. Newest first. Optional: \"new\": true or false, \"hidden\": true.",
   "games": [
     {
+      "id": "da-hood",
+      "name": "Da Hood",
+      "icon": "🏙️",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-21"
+    },
+    {
+      "id": "arsenal",
+      "name": "Arsenal",
+      "icon": "🔫",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-21"
+    },
+    {
+      "id": "paint-and-hide",
+      "name": "Paint and Hide!",
+      "icon": "🎨",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-21"
+    },
+    {
       "id": "big-haul-tycoon",
       "name": "Big Haul Tycoon",
       "icon": "🚚",
