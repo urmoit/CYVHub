@@ -2,10 +2,10 @@
   "name": "CYVHUB",
   "product": "CYVHUB Loader",
   "layout": 2,
-  "version": "1.4.1",
-  "date": "2026-12-22",
-  "headline": "Construction Tycoon Christmas update",
-  "description": "Construction Tycoon v1.0.1 is ready for the new Christmas update: automatic Candy Canes, Christmas builds, specials and Santa gifts, plus Full Auto and Smart Jobs for Premium, and fixes for Auto Build and Auto Start New Job. It only spends Candy Canes and coins, never Robux.",
+  "version": "1.4.2",
+  "date": "2026-12-24",
+  "headline": "Rivals, Build A Boat and a new watermark",
+  "description": "Rivals is back, rewritten from scratch, with aimbot, player ESP with a live preview and a skin changer with every skin and wrap. Build A Boat For Treasure is new, with a gold farm, the Christmas Invasion event and quests. Every script also gets the new CYVHUB watermark and a fix for dropdowns.",
   "color": "#EC4899",
   "scriptLink": "https://discord.com/channels/1360986140978446356/1361044944592048459",
   "premiumLink": "https://cyvhubweb-2.vercel.app/premium",
@@ -13,94 +13,180 @@
   "footer": "Thanks for using CYVHUB",
   "loader": {
     "name": "CYVHUB Loader",
-    "version": "1.4.1",
+    "version": "1.4.2",
     "changes": [
+      {
+        "type": "added",
+        "title": "Rivals",
+        "summary": "The loader now detects Rivals."
+      },
+      {
+        "type": "added",
+        "title": "Build A Boat For Treasure",
+        "summary": "The loader now detects Build A Boat For Treasure."
+      },
       {
         "type": "changed",
         "title": "What's new",
-        "summary": "Shows the Construction Tycoon v1.0.1 update."
+        "summary": "Shows the v1.4.2 update."
       }
     ]
   },
   "games": [
     {
-      "id": "construction-tycoon",
-      "name": "Construction Tycoon",
-      "icon": "🏗️",
-      "version": "1.0.1",
-      "status": "updated",
+      "id": "rivals",
+      "name": "Rivals",
+      "icon": "⚔️",
+      "version": "1.0.0",
+      "status": "new",
       "expanded": true,
-      "summary": "New Christmas tab, Full Auto and Smart Jobs for Premium, gift codes and Auto Build fixes.",
+      "summary": "Aimbot, auto shoot, player ESP with a live preview, and a skin changer with every skin and wrap.",
       "changes": [
         {
           "type": "added",
-          "title": "Full Auto (Premium)",
-          "summary": "One switch for building, truck, next jobs, upgrades, rewards and Christmas. Pick which parts it runs."
+          "title": "Aimbot",
+          "summary": "Hold a mouse button or always on, with smoothness, aim circle, head or body, visible only and lead for slow shots."
         },
         {
           "type": "added",
-          "title": "Smart Jobs (Premium)",
-          "summary": "Starts the job that pays the most coins per minute and shows your top 3. It times your own builds to get better."
+          "title": "Auto Shoot",
+          "summary": "Shoots when an enemy you can see is near your crosshair. Holds fire on Katana and Riot Shield."
         },
         {
           "type": "added",
-          "title": "Auto Claim Playtime Canes",
-          "summary": "Claims the Christmas Pass canes as soon as they are ready."
+          "title": "Magic Bullet (risky)",
+          "summary": "Your shots go to the enemy closest to your crosshair without moving your view."
         },
         {
           "type": "added",
-          "title": "Auto Claim Tree Rewards",
-          "summary": "Claims the community tree rewards you have reached."
+          "title": "Stick to Target (risky)",
+          "summary": "Stay behind or under the nearest enemy."
         },
         {
           "type": "added",
-          "title": "Auto Collect Santa Gifts",
-          "summary": "Picks up the four gifts when Santa flies over."
+          "title": "Player ESP",
+          "summary": "Box (full, corners, 3D), name, health, distance, weapon, chams, skeleton, head circle, look line, tracers and off-screen arrows."
         },
         {
           "type": "added",
-          "title": "Christmas Builds",
-          "summary": "Pick from the 7 builds, unlock them with Candy Canes and build them once or on repeat."
+          "title": "ESP Preview",
+          "summary": "A panel next to the menu shows your settings on your own avatar. Drag to turn it."
         },
         {
           "type": "added",
-          "title": "Auto Buy Specials",
-          "summary": "Buys the boosts and skins you pick when they are on offer. Keep Candy Canes sets how many to save."
+          "title": "Skin Changer",
+          "summary": "Every skin and wrap in the game, with pictures and search.",
+          "details": "Only you can see your skins. Nothing is added to your account."
         },
         {
           "type": "added",
-          "title": "Configs",
-          "summary": "Settings > Configs now saves and loads your settings for this game."
+          "title": "Warnings",
+          "summary": "Tripmine ESP and Katana Warning."
         },
         {
           "type": "added",
-          "title": "Redeem All Codes",
-          "summary": "One button that redeems every gift code found in the game files."
+          "title": "View and World",
+          "summary": "Brightness, time of day, no fog, no shadows, color filters, hide smoke and flashbangs."
         },
         {
-          "type": "changed",
-          "title": "Auto Daily Reward",
-          "summary": "Replaces Auto Daily Spin. The game removed the wheel, so it claims the normal daily reward."
+          "type": "added",
+          "title": "Custom Crosshair",
+          "summary": "4 styles with size, gap, thickness and color."
+        },
+        {
+          "type": "added",
+          "title": "Rage tab",
+          "summary": "Coming soon."
+        },
+        {
+          "type": "added",
+          "title": "Webhook",
+          "summary": "Posts to your own Discord webhook. Premium adds layouts and pings."
+        }
+      ]
+    },
+    {
+      "id": "build-a-boat",
+      "name": "Build A Boat For Treasure",
+      "icon": "⛵",
+      "version": "1.0.0",
+      "status": "new",
+      "expanded": true,
+      "summary": "Auto farm gold, the Christmas Invasion event, quests, event items, chests, codes, build files and river teleports.",
+      "changes": [
+        {
+          "type": "added",
+          "title": "Auto Farm Gold",
+          "summary": "105 gold per run, about 30 seconds each. No boat needed.",
+          "details": "Goes through all 10 stages, opens the treasure and collects the gold. Fast Reset, extra wait, rest and fly height settings."
+        },
+        {
+          "type": "added",
+          "title": "Christmas Invasion",
+          "summary": "Starts the event for your team and keeps you safe until Santa comes.",
+          "details": "Works December 16 to 30. The first win each year gives 200 gold and the Dual Candy Cane Harpoon. You can also start it and fight it yourself."
+        },
+        {
+          "type": "added",
+          "title": "Event Items",
+          "summary": "Buys the seasonal shop items that cost gold while their event is on."
+        },
+        {
+          "type": "added",
+          "title": "Quests",
+          "summary": "Finishes Cloud, Target, Ramp, Find Me and Thin Ice for you. Starts Dragon, The Box and Soccer."
+        },
+        {
+          "type": "added",
+          "title": "Host a Challenge",
+          "summary": "Host, join or leave a boat race and change its rules."
+        },
+        {
+          "type": "added",
+          "title": "Chests and codes",
+          "summary": "Buy chests, Auto Buy Chests and Redeem All Codes."
+        },
+        {
+          "type": "added",
+          "title": "Build Files and Save Slots",
+          "summary": "Save a build to a file and build it again, or use the game's own slots."
+        },
+        {
+          "type": "added",
+          "title": "River Teleports and Walk on Water",
+          "summary": "Lands you on safe water at any stage and puts a floor under you."
+        },
+        {
+          "type": "added",
+          "title": "Stats and Webhook",
+          "summary": "Gold per hour, runs and best time, posted to your own Discord webhook. Premium adds layouts and pings."
+        },
+        {
+          "type": "added",
+          "title": "Auto Build tab",
+          "summary": "Coming soon."
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "name": "UI",
+      "icon": "🖥️",
+      "expanded": true,
+      "summary": "New watermark and a dropdown fix (all games).",
+      "changes": [
+        {
+          "type": "added",
+          "title": "CYVHUB Watermark",
+          "summary": "A watermark on your screen in 3 styles. Pick it in Settings > Watermark.",
+          "details": "Bar: game, FPS, ping and time. Card: FPS, ping and an FPS graph. Text: only the name. Pick one of 6 places or drag it while the menu is open. Only Premium can turn it off."
         },
         {
           "type": "fixed",
-          "title": "Auto Build",
-          "summary": "No longer gets stuck when a pad refuses a pickup, and puts down material the site does not need."
-        },
-        {
-          "type": "fixed",
-          "title": "Auto Start New Job",
-          "summary": "Waits until the plot is free after a hand-over, then starts the next job."
-        },
-        {
-          "type": "fixed",
-          "title": "Auto Truck Restock",
-          "summary": "Skips the trip when the storage already has enough for the job."
-        },
-        {
-          "type": "fixed",
-          "title": "Site standing still",
-          "summary": "Steps aside when the site has nothing to do for 6 seconds, in case you are standing in the way."
+          "title": "Dropdowns",
+          "summary": "Clicking an item now always picks it.",
+          "details": "Clicks on the lower items could close the list without picking anything."
         }
       ]
     }

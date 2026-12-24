@@ -2,6 +2,22 @@
   "_help": "Supported games for the Discord bot script post. Upload next to changelog.json on GitHub. status: online, maintenance or patched. Newest first. Optional: \"new\": true or false, \"hidden\": true.",
   "games": [
     {
+      "id": "rivals",
+      "name": "Rivals",
+      "icon": "⚔️",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-24"
+    },
+    {
+      "id": "build-a-boat",
+      "name": "Build A Boat For Treasure",
+      "icon": "⛵",
+      "status": "online",
+      "new": true,
+      "added": "2026-12-24"
+    },
+    {
       "id": "mini-war",
       "name": "Mini War",
       "icon": "🪖",
@@ -897,13 +913,6 @@
       "name": "Build a Gun Army",
       "icon": "🔫",
       "status": "online",
-      "added": "2026-10-05"
-    },
-    {
-      "id": "rivals",
-      "name": "Rivals",
-      "icon": "⚔️",
-      "status": "maintenance",
       "added": "2026-10-05"
     },
     {
